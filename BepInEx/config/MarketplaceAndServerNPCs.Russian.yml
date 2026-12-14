@@ -1,0 +1,332 @@
+mpasn_searchbyname: Поиск по имени...
+mpasn_None: Ничего
+mpasn_Banker: Банкир
+mpasn_Trader: Торговец
+mpasn_Gambler: Крупье
+mpasn_Marketplace: Торговая площадка
+mpasn_Mail: Почта
+mpasn_Teleporter: Телепортер
+mpasn_Buffer: Зачарователь
+mpasn_Info: Информация
+mpasn_Quests: Задания
+mpasn_Feedback: Отзывы
+mpasn_Transmog: Трансмогрификация
+mpasn_sell: Продать
+mpasn_buy: Купить
+mpasn_profile: Профиль
+mpasn_gold: Золото
+mpasn_added: Добавлено $1 $2
+mpasn_spawned: Создано
+mpasn_itemname: Название предмета
+mpasn_count: Количество
+mpasn_price: Цена
+mpasn_opennpcui: Открыть меню NPC
+mpasn_openmarketplace: Открыть торговую площадку
+mpasn_changenpctype: Изменить тип NPC
+mpasn_changenpcprofile: Изменить профиль NPC (макс. 30 символов)
+mpasn_overridenpcname: Переопределить имя NPC
+mpasn_snaptogroundandrotate: Привязать к земле и повернуть
+mpasn_apply: Применить
+mpasn_income: Получить доход
+mpasn_quantity: Количество
+mpasn_youareblocked: Вы заблокированы
+mpasn_limitmarket: Лимит слотов на рынке
+mpasn_error: Ошибка
+mpasn_youget: Вы получаете
+mpasn_youneed: Вам нужно
+mpasn_quality: Качество
+mpasn_rarity: Редкость
+mpasn_mysales: Показать мои продажи
+mpasn_allowed: Разрешено
+mpasn_banned: Запрещено
+mpasn_slotlimit: Ограничение слотов
+mpasn_itemnamemarket: Название предмета
+mpasn_sellernamemarket: Продавец
+mpasn_sellmarketplace: Продать
+mpasn_buymarketplace: Купить
+mpasn_goldmarketplace: Золото
+mpasn_pricemarketplace: Цена
+mpasn_quantitymarketplace: Количество
+mpasn_sellasanon: Продать анонимно
+mpasn_cancel: Отмена
+mpasn_all: Все
+mpasn_weapons: Оружие
+mpasn_armor: Броня
+mpasn_consumable: Расходники
+mpasn_tools: Инструменты
+mpasn_resources: Ресурсы
+mpasn_withdraw: Снять
+mpasn_deposit: Внести
+mpasn_enterquantity: Введите количество...
+mpasn_bankquantity: В банке
+mpasn_cooldown: Перезарядка
+mpasn_daysleft: Осталось дней
+mpasn_complete: Завершить
+mpasn_cancelquest: Отменить
+mpasn_takequest: Взять задание
+mpasn_Pet: Питомец
+mpasn_Item: Предмет
+mpasn_Skill: Уровень навыка
+mpasn_Skill_EXP: Опыт навыка
+mpasn_Kill: Убить
+mpasn_Talk: Поговорить с
+mpasn_Harvest: Собрать урожай
+mpasn_Craft: Создать
+mpasn_Collect: Собрать
+mpasn_Build: Построить
+mpasn_Move: Добраться до
+mpasn_notenoughskilllevel: Недостаточный уровень навыка
+mpasn_needtofinishquest: Нужно завершить задание
+mpasn_needglobalkey: Нужен глобальный ключ
+mpasn_target: Цель
+mpasn_reward: Награда
+mpasn_youfinishedquest: Вы завершили задание
+mpasn_EpicMMO_EXP: <color=yellow>EpicMMO</color> Опыт
+mpasn_needepicmmolevel: Нужен уровень <color=yellow>EpicMMO</color>
+mpasn_inventory: Инвентарь
+mpasn_duration: Длительность
+mpasn_bufferbuy: Купить
+mpasn_modifyattack: Модификатор атаки
+mpasn_healthregenmodifier: Модификатор регенерации здоровья
+mpasn_staminaregenmodifier: Модификатор регенерации выносливости
+mpasn_modifyraisingskills: Модификатор прокачки навыков
+mpasn_movementspeedmodifier: Модификатор скорости передвижения
+mpasn_noisemodifier: Модификатор шума
+mpasn_maxcarryweight: Макс. переносимый вес
+mpasn_stealthbonus: Бонус к скрытности
+mpasn_runstaminadrain: Расход выносливости при беге
+mpasn_damagereduction: Снижение урона
+mpasn_needhasitem: Нужен предмет
+mpasn_opennnpcui: Меню NPC
+mpasn_fashionmenu: Меню внешности
+mpasn_removenpc: Удалить NPC
+mpasn_interact: Взаимодействовать
+mpasn_expired: ИСТЕКЛО
+mpasn_taxes: Налоги
+mpasn_overridenpcmodel: Переопределить модель NPC
+mpasn_setpatroldata: Точки патрулирования (X0,Z0,X1,Z1 и т.д.)
+mpasn_leftitem: Предмет в левой руке
+mpasn_rightitem: Предмет в правой руке
+mpasn_helmetitem: Шлем
+mpasn_chestitem: Нагрудник
+mpasn_legsitem: Поножи
+mpasn_capeitem: Плащ
+mpasn_leftbackitem: Предмет за спиной слева
+mpasn_rightbackitem: Предмет за спиной справа
+mpasn_hairitem: Причёска (индекс)
+mpasn_haircolor: Цвет волос (#hex)
+mpasn_skincolor: Цвет кожи (#hex)
+mpasn_modelscale: Масштаб модели
+mpasn_interactanimation: Анимация взаимодействия
+mpasn_greetanimation: Анимация приветствия
+mpasn_byeanimation: Анимация прощания
+mpasn_greettext: Текст приветствия
+mpasn_byetext: Текст прощания
+mpasn_craftinganimation: Анимация крафта (индекс)
+mpasn_bearditem: Борода (индекс)
+mpasn_beardcolor: Цвет бороды (#hex)
+mpasn_interactsound: Звук взаимодействия
+mpasn_textfont: Шрифт текста
+mpasn_textsize: Размер текста
+mpasn_textheight: Высота текста
+mpasn_noitems: Нет предметов
+mpasn_enabledebugmode: Сначала включите <color=#00FFFF>Режим отладки</color>
+mpasn_teleportwithore: НЕЛЬЗЯ ТЕЛЕПОРТИРОВАТЬСЯ С РУДОЙ
+mpasn_cantteleport: Запрет телепортации
+mpasn_nobuilddamage: Защита построек от урона
+mpasn_pushaway: Выталкивать игроков
+mpasn_cantbuild: Запрет строительства
+mpasn_cantusepickaxe: Запрет использования кирки
+mpasn_nointeractions: Запрет взаимодействий
+mpasn_cantattack: Запрет атак
+mpasn_pvponly: Только PvP
+mpasn_pveonly: Только PvE
+mpasn_periodichealALL: Периодическое лечение (всех)
+mpasn_periodicheal: Периодическое лечение
+mpasn_periodicdamage: Периодический урон
+mpasn_increasedamagePlayer: Увеличенный урон (игроки)
+mpasn_increasedamageMonsters: Увеличенный урон (монстры)
+mpasn_nomonsters: Без монстров
+mpasn_movementspeedmultiplier: Множитель скорости передвижения
+mpasn_nodeathpenalty: Без потери навыков при смерти
+mpasn_noportals: Запрет порталов
+mpasn_infinitefuel: Бесконечное топливо
+mpasn_nointeractitems: Запрет подбора предметов
+mpasn_nointeractcraftingstations: Запрет станков крафта
+mpasn_nointeractitemstands: Запрет стоек для предметов
+mpasn_nointeractchests: Запрет сундуков
+mpasn_nointeractdoors: Запрет дверей
+mpasn_nostructuresupport: Отключить опору построек
+mpasn_nointeractportals: Запрет порталов (взаимодействие)
+mpasn_noitemloss: Без потери предметов при смерти
+mpasn_npcloader: Загрузчик NPC
+mpasn_save: Сохранить
+mpasn_gamblebutton: ИГРАТЬ
+mpasn_gambleryouhaveachance: Вы можете получить
+mpasn_itemsperroll: Предметов за раз
+mpasn_questfinished: Вы уже выполнили это задание
+mpasn_questtaken: Вы уже взяли это задание
+mpasn_transmog_onehandedweapon: Одноручное оружие
+mpasn_transmog_twohandedweapon: Двуручное оружие
+mpasn_transmog_bow: Луки
+mpasn_transmog_shield: Щиты
+mpasn_transmog_999: Любое
+mpasn_transmog_helmet: Шлемы
+mpasn_transmog_chest: Нагрудники
+mpasn_transmog_legs: Поножи
+mpasn_transmog_shoulder: Плащи
+mpasn_transmog_tool: Инструменты
+mpasn_transmog_utility: Аксессуары
+mpasn_transmog_price: Цена
+mpasn_transmog_transmogrifiedinfo: Внешний вид изменён на
+mpasn_tooltip_pet: Существо появится прирученным, если это возможно
+mpasn_tooltip_epicmmo: Добавляет опыт <color=yellow>EpicMMO</color>
+mpasn_tooltip_addskilllevel: Повышает уровень навыка
+mpasn_tooltip_addskillexp: Добавляет опыт навыка
+mpasn_questjournal: Журнал заданий
+mpasn_infiniteeitr: Бесконечный Эйтр
+mpasn_infinitestamina: Бесконечная выносливость
+mpasn_nomistlandsmist: Без тумана в Туманных землях
+mpasn_transmog_twohandedweaponleft: Двуручное оружие (левая рука)
+mpasn_transmog_eff0: Без эффекта
+mpasn_transmog_eff21: Любой эффект
+mpasn_needmhlevel: Нужен уровень <color=#00FFFF>Magic</color><color=yellow>Heim</color>
+mpasn_MH_EXP: Опыт <color=#00FFFF>Magic</color><color=yellow>Heim</color>
+mpasn_tooltip_mh: Добавляет опыт <color=#00FFFF>Magic</color><color=yellow>Heim</color>
+kg_banker_putall: Положить всё
+mpasn_periodicanimation: Периодическая анимация
+mpasn_periodicanimationtime: Интервал периодической анимации
+mpasn_currency: Валюта
+mpasn_messages: Сообщения
+mpasn_periodicsound: Периодический звук
+mpasn_periodicsoundtime: Интервал периодического звука
+mpasn_setnpcdialogue: Прикрепить диалог NPC
+mpasn_needhasbuff: Нужен бафф
+mpasn_nocreaturedrops: Без выпадения лута с существ
+mpasn_questtimelimit: Ограничение по времени
+mpasn_questtimelimitfail: Время истекло
+mpasn_queststillnotfinished: Прогресс задания не завершён
+mpasn_questalreadyfinished: Прогресс задания уже завершён
+mpasn_questnottaken: Задание не взято
+mpasn_toomuchskilllevel: Слишком высокий уровень навыка
+mpasn_notneedglobalkey: Глобальный ключ уже активен
+mpasn_notneedhasbuff: Бафф уже активен
+mpasn_neednothasitem: У вас уже есть этот предмет
+mpasn_zoneloading: Загрузка зоны...
+mpasn_JC_Item: Предмет ювелирного дела
+mpasn_JC_RandomItem: Случайный предмет ювелирного дела
+mpasn_Cozyheim_EXP: Опыт <color=yellow>Cozyheim</color>
+mpasn_tooltip_cozyheim: Добавляет опыт <color=yellow>Cozyheim</color>
+mpasn_needcozyheimlevel: Нужен уровень <color=yellow>Cozyheim</color>
+mpasn_toomuchepicmmolevel: Слишком высокий уровень <color=yellow>EpicMMO</color>
+mpasn_toomuchcozyheimlevel: Слишком высокий уровень <color=yellow>Cozyheim</color>
+mpasn_needtitle: Нужно звание
+mpasn_dontneedtitle: У вас уже есть это звание
+mpasn_Leaderboard: Таблица лидеров
+mpasn_Leaderboard_PlayerName: Имя игрока
+mpasn_Leaderboard_AchScore: "Очки\nдостижений"
+mpasn_Leaderboard_CreaturesKilled: "Убито\nсуществ"
+mpasn_Leaderboard_PlayersKilled: "Убито\nигроков"
+mpasn_Leaderboard_StructuresBuilt: "Построено\nобъектов"
+mpasn_Leaderboard_Harvested: "Собрано\nрастений"
+mpasn_Leaderboard_ItemsCrafted: "Создано\nпредметов"
+mpasn_Leaderboard_AmountOfDeath: "Количество\nсмертей"
+mpasn_Leaderboard_MapExplored: "Исследовано\nкарты"
+mpasn_LeaderboardAchievements: " —\nДостижения"
+mpasn_needtitlescore: Нужны очки достижений
+mpasn_dontneedtitlescore: Слишком много очков достижений
+mpasn_addedtobank: Добавлено в банк
+mpasn_savenpc: Сохранить NPC
+mpasn_transmog_clear: Очистить
+mpasn_trader_sendtobank: "Отправлять в банк\n<color=green>Вкл</color>"
+mpasn_trader_sendtobankoff: "Отправлять в банк\n<color=red>Выкл</color>"
+mpasn_dropmultiplier: Множитель выпадения лута
+mpasn_needmodinstalled: Нужен установленный мод
+mpasn_dontneedmodinstalled: Этот мод не должен быть установлен
+mpasn_needIronGateStatMore: Нужно больше игровой статистики
+mpasn_needIronGateStatLess: Нужно меньше игровой статистики
+mpasn_npcispinned: Показывать на карте
+mpasn_lootbox: Лутбокс
+mpasn_noguild: Вы должны состоять в гильдии
+mpasn_hasguild: Вы не должны состоять в гильдии
+mpasn_needguildlevelmore: Нужен уровень гильдии не ниже
+mpasn_needguildlevelless: Нужен уровень гильдии ниже
+mpasn_needguildname: Нужна определённая гильдия
+mpasn_dontneedguildname: Нельзя состоять в этой гильдии
+mpasn_needguildachievement: Нужно достижение гильдии
+mpasn_dontneedguildachievement: Нельзя иметь это достижение гильдии
+mpasn_GuildAddLevel: Повысить уровень гильдии
+mpasn_Dialogues: Диалоги
+mpasn_onlyforguildterritory: Территория гильдии
+mpasn_nothinglootbox: Пусто :(
+mpasn_lootboxone: <color=orange>Нажмите ПКМ, чтобы открыть и получить <b><color=green>один случайный</color></b> предмет из списка:</color>
+mpasn_lootboxall: <color=orange>Нажмите ПКМ, чтобы открыть и получить <b><color=green>все</color></b> предметы из списка:</color>
+mpasn_lootboxallwithchance: <color=orange>Нажмите ПКМ, чтобы открыть и получить <b><color=green>предметы (с шансом)</color></b> из списка:</color>
+mpasn_onlyforvip: Только для <color=#32CD32>VIP</color>-игроков
+mpasn_notforvip: Недоступно для <color=#32CD32>VIP</color>-игроков
+mpasn_Battlepass_EXP: Опыт боевого пропуска
+mpasn_setmappinicon: Иконка метки на карте
+mpasn_needcustomvalue: Нужно пользовательское значение
+mpasn_dontneedcustomvalue: Слишком большое пользовательское значение
+mpasn_CustomValue: Пользовательское значение
+mpasn_SetCustomValue: Установить пользовательское значение
+mpasn_AddCustomValue: Добавить пользовательское значение
+mpasn_CMS_TradePost: Торговый пост
+mpasn_CMS_TradePost_SlotCancelled: Лот отменён
+mpasn_CMS_TradePost_SlotBought: Лот куплен
+mpasn_CMS_TradePost_YouSoldItem: Вы продали предмет
+mpasn_CMS_TradePost_YouBoughtItemFrom: Вы купили предмет у
+mpasn_CMS_TradePost_Income: Доход
+mpasn_CMS_TradePost_SlotCancelledMessage: Лот на торговом посту отменён
+mpasn_CMS_Price: Цена
+mpasn_CMS_Taxes: Налоги
+mpasn_CMS_From: От
+mpasn_CMS_Subject: Тема
+mpasn_CMS_Message: Сообщение
+mpasn_CMS_Inbox: Входящие
+mpasn_CMS_Prev: Назад
+mpasn_CMS_Next: Вперёд
+mpasn_CMS_OpenMail: Открыть письмо
+mpasn_CMS_SendMail: Отправить письмо
+mpasn_CMS_MyMail: Мои письма
+mpasn_CMS_Confirm: Подтвердить
+mpasn_CMS_Close: Закрыть
+mpasn_CMS_Delete: Удалить
+mpasn_CMS_TakeAll: Забрать всё
+mpasn_CMS_Attachments: Вложения
+mpasn_CMS_ChooseTarget: Выбрать получателя
+mpasn_CMS_EnterName: Имя отправителя
+mpasn_CMS_EnterSubject: Тема
+mpasn_CMS_EnterMessage: Сообщение
+mpasn_CMS_ExpirationHours: Срок хранения (часов)
+mpasn_CMS_AttachmentData: Данные вложения (префаб, количество, уровень...)
+mpasn_CMS_Days: дн.
+mpasn_CMS_Hours: ч.
+mpasn_CMS_Minutes: мин.
+mpasn_CMS_Seconds: сек.
+mpasn_CMS_Expired: Истекло
+mpasn_RustyClasses_EXP: Опыт Rusty Classes
+mpasn_needplayerkey: Нужен ключ игрока
+mpasn_notneedplayerkey: Ключ игрока уже активен
+mpasn_youcantcompletequesthere: Вы не можете завершить задание здесь
+mpasn_RandomItem: Случайный предмет
+mpasn_needcurrenthealthmore: Нужно текущего здоровья больше чем
+mpasn_needcurrenthealthless: Нужно текущего здоровья меньше чем
+mpasn_needcurrentstaminamore: Нужно текущей выносливости больше чем
+mpasn_needcurrentstaminaless: Нужно текущей выносливости меньше чем
+mpasn_needcurrenteitrless: Нужно текущего Эйтра меньше чем
+mpasn_needcurrenteitrmore: Нужно текущего Эйтра больше чем
+mpasn_needmaxhealthmore: Нужно макс. здоровья больше чем
+mpasn_needmaxhealthless: Нужно макс. здоровья меньше чем
+mpasn_needmaxstaminamore: Нужно макс. выносливости больше чем
+mpasn_needmaxstaminaless: Нужно макс. выносливости меньше чем
+mpasn_needmaxeitrmore: Нужно макс. Эйтра больше чем
+mpasn_needmaxeitrless: Нужно макс. Эйтра меньше чем
+marketplace_cannotleaveguild: Вы не можете покинуть гильдию
+mpasn_faction_usableonly: "Доступно для использования только: "
+mpasn_faction_craftableonly: "Доступно для создания только: "
+mpasn_faction_buildableonly: "Доступно для строительства только: "
+mpasn_faction_availablefor: "Доступно для: "
+mpasn_faction_notinfaction: Вы не состоите во фракции
+mpasn_faction_buffname: Бафф фракции
+mpasn_faction_loaded: "<color=green>Система фракций загружена</color>"

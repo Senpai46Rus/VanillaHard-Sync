@@ -1,0 +1,98 @@
+CustomLevelupGenerators:
+  early_game:
+  - MaxLevel: 3
+    MinLevel: 0
+    LevelUpChance: 0.17
+    LevelupCalculationStyle: Exponential
+  late_game:
+  - MaxLevel: 3
+    LevelUpChance: 0.2
+    LevelupCalculationStyle: Gaussian
+    GaussianOffset: 0.25
+BiomeConfiguration:
+  All:
+    DistanceScaleModifier: 0
+    SpawnRateModifier: 1
+    NightSettings:
+      NightLevelUpChanceScaler: 1.2
+      CreatureSpawnsDisabled: []
+  Meadows:
+    BiomeMaxLevelOverride: 3
+  BlackForest:
+    BiomeMaxLevelOverride: 3
+  Swamp:
+    BiomeMaxLevelOverride: 3
+  Mountain:
+    BiomeMaxLevelOverride: 3
+  Plains:
+    BiomeMaxLevelOverride: 3
+  Mistlands:
+    BiomeMaxLevelOverride: 3
+  AshLands:
+    BiomeMaxLevelOverride: 3
+    DistanceScaleModifier: 0
+  DeepNorth:
+    BiomeMaxLevelOverride: 3
+    DistanceScaleModifier: 0
+CreatureConfiguration:
+  Hen:
+    CreatureMaxLevelOverride: 1
+    CustomCreatureLevelUpChance:
+      1: 0
+  Chicken:
+    CreatureMaxLevelOverride: 1
+    CustomCreatureLevelUpChance:
+      1: 0
+  piece_TrainingDummy:
+    CustomCreatureLevelUpChance:
+      1: 100
+      2: 100
+      3: 0
+    CreatureMaxLevelOverride: 11
+    CreatureBaseValueModifiers:
+      BaseHealth: 1.05
+      BaseDamage: 0.95
+      Speed: 1.05
+      Size: 1.05
+      AttackSpeed: 1.05
+    CreaturePerLevelValueModifiers:
+      HealthPerLevel: 0.3
+      DamagePerLevel: 0.05
+      SizePerLevel: 0.005
+  Troll:
+    CreaturePerLevelValueModifiers:
+      SizePerLevel: 0.05
+  Bjorn:
+    CreaturePerLevelValueModifiers:
+      SizePerLevel: 0.05
+  GoblinBruteBros: {}
+  GoblinShaman_Hildir: {}
+  GoblinBrute_Hildir: {}
+  Skeleton_Hildir: {}
+  Fenring_Cultist_Hildir: {}
+  Charred_Melee_Dyrnwyn: {}
+DefaultCreatureLevelUpChance:
+  1: 17
+  2: 4
+  3: 1.2
+  4: 0
+EnableDistanceLevelBonus: false
+DistanceLevelBonus: {}
+ConditionalCreatureLevelupChance: {}
+ConditionalTierVersion: 2
+ConditionalBossKeyOrder:
+- defeated_eikthyr
+- defeated_gdking
+- defeated_bonemass
+- defeated_dragon
+- defeated_goblinking
+- defeated_queen
+- defeated_fader
+- defeated_frozenking_p3
+LevelupChanceTablesBySpan:
+  4:
+    1: 17
+    2: 4
+    3: 1.2
+    4: 0
+

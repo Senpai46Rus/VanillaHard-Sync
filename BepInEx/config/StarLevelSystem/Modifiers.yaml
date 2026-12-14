@@ -1,0 +1,268 @@
+ModifiersVersion: 1
+ModifierGlobalSettings:
+  GlobalIgnorePrefabList:
+  - piece_TrainingDummy
+MajorModifiers:
+  Brutal:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.07
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  ElementalChaos:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Fire:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Frost:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Poison:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 1
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Lightning:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 0.3
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Splitter:
+    Enabled: false
+    SelectionWeight: 0
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 2
+  SoulEater:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.05
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  ResistPierce:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.4
+  ResistSlash:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.4
+  ResistBlunt:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.4
+  Reflection:
+    Enabled: false
+    SelectionWeight: 0
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.25
+      Config:
+        ReflectedDamage: 0.75
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Vampiric:
+    SelectionWeight: 6
+    Config:
+      PerlevelPower: 0.01
+      BasePower: 0.15
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Shielded:
+    SelectionWeight: 5
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.3
+      Config:
+        RegenDuration: 15
+        RegenDelay: 4
+MinorModifiers:
+  ResistFire:
+    SelectionWeight: 5
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistFrost:
+    SelectionWeight: 4
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistPoison:
+    SelectionWeight: 3
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  ResistSpirit:
+    SelectionWeight: 2
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+  FireNova:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 1.5
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  PoisonNova:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.2
+      BasePower: 1.5
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Lootbags:
+    SelectionWeight: 12
+    Config:
+      PerlevelPower: 0.2
+      BasePower: 2
+  Alert:
+    SelectionWeight: 10
+    Config:
+      PerlevelPower: 0.05
+      BasePower: 2
+  Big:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.25
+  Small:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.4
+      Config:
+        DamageReduction: 0.25
+        MinimumRoll: 0.3
+  Fast:
+    SelectionWeight: 10
+    Config:
+      BasePower: 0.2
+  StaminaDrain:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 0.1
+      Config:
+        BlockReduction: 0.25
+        ParryReduction: 0.75
+        DodgeReduction: 1
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  Evolving:
+    Enabled: false
+    SelectionWeight: 0
+    Config:
+      PerlevelPower: 1
+      BasePower: 10
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  EitrDrain:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 0.2
+      Config:
+        BlockReduction: 0.25
+        ParryReduction: 0.75
+        DodgeReduction: 1
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+    AllowedBiomes:
+    - Mistlands
+    - AshLands
+  Stalward:
+    SelectionWeight: 6
+    Config:
+      PerlevelPower: 0.02
+      BasePower: 0.5
+      Config:
+        MaxReduction: 0.9
+  Regenerating:
+    SelectionWeight: 6
+    Config:
+      PerlevelPower: 0.002
+      BasePower: 0.01
+      Config:
+        OutOfCombatDelay: 4
+  FrostNova:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 1.5
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+  LightningNova:
+    SelectionWeight: 8
+    Config:
+      PerlevelPower: 0.1
+      BasePower: 1.5
+    UnallowedCreatures:
+    - Deer
+    - Hare
+    - Chicken
+    - Hen
+BossModifiers: {}

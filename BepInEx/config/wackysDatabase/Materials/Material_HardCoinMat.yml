@@ -1,0 +1,6 @@
+name: HardCoinMat
+original: Ruby
+changes:
+  colors:
+    _Color: [0.55, 0.82, 0.95, 1.0]
+    _EmissionColor: [0.15, 0.35, 0.5, 1.0]
