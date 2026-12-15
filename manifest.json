@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15 03:02:34",
-  "totalFiles": 537,
+  "updatedAt": "2026-12-15 03:42:00",
+  "totalFiles": 540,
   "files": [
     {
       "path": ".doorstop_version",
@@ -126,6 +126,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.enoq.fylgja.cfg",
       "hash": "875AE7896393A58749D98B74177FCFB249A3C0FC2D276EAFDAC63FCEB7F74977",
       "size": 1845,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/com.geronimo.valheim.immersivefirstperson.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.geronimo.valheim.immersivefirstperson.cfg",
+      "hash": "87B254DD2B2D8025C9EE749025D1FE7807DE401AD3F776D1D542DA56BADEB7D4",
+      "size": 20909,
       "keepPlayerChanges": true
     },
     {
@@ -598,6 +605,13 @@
       "keepPlayerChanges": false
     },
     {
+      "path": "BepInEx/plugins/BlacksmithTools.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/BlacksmithTools.dll",
+      "hash": "CD2F47AEFA09681750F08BC27628DB518A752FF9AFBDDAF34D2900AB43DA02D2",
+      "size": 19456,
+      "keepPlayerChanges": false
+    },
+    {
       "path": "BepInEx/plugins/CatosAntiCheat.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/CatosAntiCheat.dll",
       "hash": "41D1E761AD990352397AAA850D5747120460824BD4DBF6CFF638E9A029D96670",
@@ -693,6 +707,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/GammaOfNightLights.dll",
       "hash": "B49C8DFFA0C2256117094F4F4092D3DE93694B7868D544527B7A21BC2EE92582",
       "size": 18944,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/ImmersiveFirstPerson.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/ImmersiveFirstPerson.dll",
+      "hash": "85A93460BA16EACB032434CA01032A817AE93E208F8F6191F39BB6A129EC5D6B",
+      "size": 73728,
       "keepPlayerChanges": false
     },
     {
