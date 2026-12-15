@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15 03:42:00",
-  "totalFiles": 540,
+  "updatedAt": "2026-12-15 14:55:24",
+  "totalFiles": 541,
   "files": [
     {
       "path": ".doorstop_version",
@@ -847,6 +847,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardClockAndPins.dll",
       "hash": "A0767E484283AA1034AE75E41199F0173D34C0C593CD4629419609099A7DDF86",
       "size": 14336,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/VanillaHardGuard_Strazh.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardGuard_Strazh.dll",
+      "hash": "76EE14C1865CD6548E1825ED0232845432857A723FCBC749D3522F63903C0114",
+      "size": 34304,
       "keepPlayerChanges": false
     },
     {
