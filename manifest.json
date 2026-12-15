@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15 00:07:06",
-  "totalFiles": 537,
+  "updatedAt": "2026-12-15 01:27:14",
+  "totalFiles": 536,
   "files": [
     {
       "path": ".doorstop_version",
@@ -707,13 +707,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/kg.Marketplace.dll",
       "hash": "1C6E1B0C7F1972281671FC7DE793D2A58B09EC5A17C5875B2868A85DA2FE550D",
       "size": 9695744,
-      "keepPlayerChanges": false
-    },
-    {
-      "path": "BepInEx/plugins/Mod_Hard_Ward.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Mod_Hard_Ward.dll",
-      "hash": "DFB0D3AFE0A668D7DCC04598F4B4428A1448D4B24C99CAC2D6AF5B07AC5FF7E5",
-      "size": 53760,
       "keepPlayerChanges": false
     },
     {
