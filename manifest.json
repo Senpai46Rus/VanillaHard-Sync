@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 22:08:19",
+  "updatedAt": "2026-12-16 00:30:37",
   "totalFiles": 541,
   "files": [
     {
@@ -852,8 +852,8 @@
     {
       "path": "BepInEx/plugins/VanillaHardGuard_Strazh.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardGuard_Strazh.dll",
-      "hash": "6CB9AF8A417847A53E17524B5DD1D00CD8D137E5ADB5413A282D981DCFC281FC",
-      "size": 31232,
+      "hash": "8B1BDE01AE640C6DC899846A04F71B8C10EB976E18A0B02F8A7C4CB22EA084F2",
+      "size": 27136,
       "keepPlayerChanges": false
     },
     {
