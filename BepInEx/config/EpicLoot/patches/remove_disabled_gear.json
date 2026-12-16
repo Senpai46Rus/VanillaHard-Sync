@@ -1,0 +1,223 @@
+{
+  "TargetFile": "loottables.json",
+  "Author": "ServerAdmin",
+  "RequireAll": false,
+  "Patches": [
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'neckhelm' || @.Item == 'neckchest' || @.Item == 'necklegs' || @.Item == 'chiefhelmboar' || @.Item == 'chiefhelmdeer' || @.Item == 'chiefchest' || @.Item == 'chieflegs' || @.Item == 'bronzetrollhelm' || @.Item == 'trollchest' || @.Item == 'trolllegs' || @.Item == 'heavybronzehelm' || @.Item == 'heavybronzechest' || @.Item == 'heavybronzelegs' || @.Item == 'ancienthelm' || @.Item == 'ancientchest' || @.Item == 'ancientlegs' || @.Item == 'trollhelm' || @.Item == 'knighthelm' || @.Item == 'knightchest' || @.Item == 'knightlegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'swamphelm' || @.Item == 'swampchest' || @.Item == 'swamplegs' || @.Item == 'ancientironhelm' || @.Item == 'ancientironchest' || @.Item == 'ancientironlegs' || @.Item == 'heavywolfhelm' || @.Item == 'heavywolfchest' || @.Item == 'heavywolflegs' || @.Item == 'skoghelm' || @.Item == 'skogchest' || @.Item == 'skoglegs' || @.Item == 'norahchest' || @.Item == 'norahlegs' || @.Item == 'norahhelm' || @.Item == 'norahhelmalt' || @.Item == 'sven' || @.Item == 'svenchest' || @.Item == 'svenlegs' || @.Item == 'bphelm' || @.Item == 'bpchest' || @.Item == 'bplegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ss_lightwraithhelm' || @.Item == 'ss_lightwraith' || @.Item == 'ss_lightwraith_legs' || @.Item == 'ss_cape_lightwraith' || @.Item == 'bonetitanhelm' || @.Item == 'bonetitanchest' || @.Item == 'bonetitanlegs' || @.Item == 'bearhelm' || @.Item == 'bearchest' || @.Item == 'bearlegs' || @.Item == 'loxhunthelm' || @.Item == 'loxhuntchest' || @.Item == 'loxhuntlegs' || @.Item == 'ss_barbhelm' || @.Item == 'ss_barbchest' || @.Item == 'ss_barblegs' || @.Item == 'obswolfhelm' || @.Item == 'obswolfchest' || @.Item == 'obswolflegs')]",
+      "Action": "Remove"
+    },
+
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'heavycarhelm' || @.Item == 'heavycarchest' || @.Item == 'heavycarlegs' || @.Item == 'frostmagehelm' || @.Item == 'frostmagechest' || @.Item == 'frostmagelegs' || @.Item == 'druidhelm' || @.Item == 'druidchest' || @.Item == 'druidlegs' || @.Item == 'runeknighthelm' || @.Item == 'runeknightchest' || @.Item == 'runeknightlegs' || @.Item == 'bearhelm2' || @.Item == 'bearchest2' || @.Item == 'bearlegs2' || @.Item == 'samuraihelm' || @.Item == 'samuraichest' || @.Item == 'samurailegs' || @.Item == 'valkhelm' || @.Item == 'valkchest' || @.Item == 'valklegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'warlordhelm' || @.Item == 'warlordchest' || @.Item == 'warlordlegs' || @.Item == 'ss_wraithhelm' || @.Item == 'ss_wraithchest' || @.Item == 'ss_wraithlegs' || @.Item == 'stjudehelm' || @.Item == 'stjudechest' || @.Item == 'stjudelegs' || @.Item == 'heavybearhelm' || @.Item == 'heavybearchest' || @.Item == 'heavybearlegs' || @.Item == 'lagihelmalt' || @.Item == 'lagichest' || @.Item == 'lagipants' || @.Item == 'ss_korokhelm' || @.Item == 'ss_korokchest' || @.Item == 'ss_koroklegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ss_dragonlordhelm' || @.Item == 'ss_dragonlordchest' || @.Item == 'ss_dragonlordlegs' || @.Item == 'trueskoghelm' || @.Item == 'trueskogchest' || @.Item == 'trueskoglegs' || @.Item == 'sven2' || @.Item == 'sven3' || @.Item == 'sven2chest' || @.Item == 'sven2legs' || @.Item == 'ss_frodehelm' || @.Item == 'ss_frodechest' || @.Item == 'ss_frodelegs' || @.Item == 'ss_storrhelm' || @.Item == 'ss_storrchest' || @.Item == 'ss_storrlegs' || @.Item == 'wshelm' || @.Item == 'wschest' || @.Item == 'wslegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ss_cape_boar' || @.Item == 'ss_ashcape' || @.Item == 'ss_serpentcape' || @.Item == 'ss_storrcape' || @.Item == 'ss_cape_bear' || @.Item == 'ChitinHelmet' || @.Item == 'ChitinChest' || @.Item == 'ChitinLegs' || @.Item == 'ChitinCape')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'neckhelm' || @.Item == 'neckchest' || @.Item == 'necklegs' || @.Item == 'chiefhelmboar' || @.Item == 'chiefhelmdeer' || @.Item == 'chiefchest' || @.Item == 'chieflegs' || @.Item == 'bronzetrollhelm' || @.Item == 'trollchest' || @.Item == 'trolllegs' || @.Item == 'heavybronzehelm' || @.Item == 'heavybronzechest' || @.Item == 'heavybronzelegs' || @.Item == 'ancienthelm' || @.Item == 'ancientchest' || @.Item == 'ancientlegs' || @.Item == 'trollhelm' || @.Item == 'knighthelm' || @.Item == 'knightchest' || @.Item == 'knightlegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'swamphelm' || @.Item == 'swampchest' || @.Item == 'swamplegs' || @.Item == 'ancientironhelm' || @.Item == 'ancientironchest' || @.Item == 'ancientironlegs' || @.Item == 'heavywolfhelm' || @.Item == 'heavywolfchest' || @.Item == 'heavywolflegs' || @.Item == 'skoghelm' || @.Item == 'skogchest' || @.Item == 'skoglegs' || @.Item == 'norahchest' || @.Item == 'norahlegs' || @.Item == 'norahhelm' || @.Item == 'norahhelmalt' || @.Item == 'sven' || @.Item == 'svenchest' || @.Item == 'svenlegs' || @.Item == 'bphelm' || @.Item == 'bpchest' || @.Item == 'bplegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'ss_lightwraithhelm' || @.Item == 'ss_lightwraith' || @.Item == 'ss_lightwraith_legs' || @.Item == 'ss_cape_lightwraith' || @.Item == 'bonetitanhelm' || @.Item == 'bonetitanchest' || @.Item == 'bonetitanlegs' || @.Item == 'bearhelm' || @.Item == 'bearchest' || @.Item == 'bearlegs' || @.Item == 'loxhunthelm' || @.Item == 'loxhuntchest' || @.Item == 'loxhuntlegs' || @.Item == 'ss_barbhelm' || @.Item == 'ss_barbchest' || @.Item == 'ss_barblegs' || @.Item == 'obswolfhelm' || @.Item == 'obswolfchest' || @.Item == 'obswolflegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'heavycarhelm' || @.Item == 'heavycarchest' || @.Item == 'heavycarlegs' || @.Item == 'frostmagehelm' || @.Item == 'frostmagechest' || @.Item == 'frostmagelegs' || @.Item == 'druidhelm' || @.Item == 'druidchest' || @.Item == 'druidlegs' || @.Item == 'runeknighthelm' || @.Item == 'runeknightchest' || @.Item == 'runeknightlegs' || @.Item == 'bearhelm2' || @.Item == 'bearchest2' || @.Item == 'bearlegs2' || @.Item == 'samuraihelm' || @.Item == 'samuraichest' || @.Item == 'samurailegs' || @.Item == 'valkhelm' || @.Item == 'valkchest' || @.Item == 'valklegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'warlordhelm' || @.Item == 'warlordchest' || @.Item == 'warlordlegs' || @.Item == 'ss_wraithhelm' || @.Item == 'ss_wraithchest' || @.Item == 'ss_wraithlegs' || @.Item == 'stjudehelm' || @.Item == 'stjudechest' || @.Item == 'stjudelegs' || @.Item == 'heavybearhelm' || @.Item == 'heavybearchest' || @.Item == 'heavybearlegs' || @.Item == 'lagihelmalt' || @.Item == 'lagichest' || @.Item == 'lagipants' || @.Item == 'ss_korokhelm' || @.Item == 'ss_korokchest' || @.Item == 'ss_koroklegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'ss_dragonlordhelm' || @.Item == 'ss_dragonlordchest' || @.Item == 'ss_dragonlordlegs' || @.Item == 'trueskoghelm' || @.Item == 'trueskogchest' || @.Item == 'trueskoglegs' || @.Item == 'sven2' || @.Item == 'sven3' || @.Item == 'sven2chest' || @.Item == 'sven2legs' || @.Item == 'ss_frodehelm' || @.Item == 'ss_frodechest' || @.Item == 'ss_frodelegs' || @.Item == 'ss_storrhelm' || @.Item == 'ss_storrchest' || @.Item == 'ss_storrlegs' || @.Item == 'wshelm' || @.Item == 'wschest' || @.Item == 'wslegs')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'ss_cape_boar' || @.Item == 'ss_ashcape' || @.Item == 'ss_serpentcape' || @.Item == 'ss_storrcape' || @.Item == 'ss_cape_bear' || @.Item == 'ChitinHelmet' || @.Item == 'ChitinChest' || @.Item == 'ChitinLegs' || @.Item == 'ChitinCape')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorLegionaryHelmet_DO' || @.Item == 'ArmorLegionaryChest_DO' || @.Item == 'ArmorLegionaryLegs_DO' || @.Item == 'ArmorSilentThornHelmet_DO' || @.Item == 'ArmorSilentThornChest_DO' || @.Item == 'ArmorSilentThornLegs_DO' || @.Item == 'ArmorCrusaderHelmet_DO' || @.Item == 'ArmorCrusaderChest_DO' || @.Item == 'ArmorCrusaderLegs_DO' || @.Item == 'ArmorCrusaderCape_DO' || @.Item == 'ArmorCaptainHelmet_DO' || @.Item == 'ArmorCaptainChest_DO' || @.Item == 'ArmorCaptainLegs_DO' || @.Item == 'ArmorCaptainCape_DO' || @.Item == 'ArmorBogCultistHelmet_DO' || @.Item == 'ArmorBogCultistChest_DO' || @.Item == 'ArmorBogCultistLegs_DO' || @.Item == 'ArmorBogCultistCape_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorSnowTalonHelmet_DO' || @.Item == 'ArmorSnowTalonChest_DO' || @.Item == 'ArmorSnowTalonLegs_DO' || @.Item == 'ArmorSnowTalonCape_DO' || @.Item == 'ArmorBlackJuggernautHelmet_DO' || @.Item == 'ArmorBlackJuggernautChest_DO' || @.Item == 'ArmorBlackJuggernautLegs_DO' || @.Item == 'ArmorBlackJuggernautCape_DO' || @.Item == 'ArmorShogunHelmet_DO' || @.Item == 'ArmorShogunChest_DO' || @.Item == 'ArmorShogunLegs_DO' || @.Item == 'ArmorShogunCape_DO' || @.Item == 'ArmorEmirHelmet_DO' || @.Item == 'ArmorEmirChest_DO' || @.Item == 'ArmorEmirLegs_DO' || @.Item == 'ArmorEmirCape_DO' || @.Item == 'ArmorWukongHelmet_DO' || @.Item == 'ArmorWukongChest_DO' || @.Item == 'ArmorWukongLegs_DO' || @.Item == 'ArmorWukongCape_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorNocturneBladeHelmet_DO' || @.Item == 'ArmorNocturneBladeChest_DO' || @.Item == 'ArmorNocturneBladeLegs_DO' || @.Item == 'ArmorNocturneBladeCape_DO' || @.Item == 'ArmorCharredWarlordHelmet_DO' || @.Item == 'ArmorCharredWarlordChest_DO' || @.Item == 'ArmorCharredWarlordLegs_DO' || @.Item == 'ArmorCharredWarlordCape_DO' || @.Item == 'ArmorOniHelmet_DO' || @.Item == 'ArmorOniChest_DO' || @.Item == 'ArmorOniLegs_DO' || @.Item == 'ArmorLegionaryBelt_DO' || @.Item == 'ArmorCrusaderBelt_DO' || @.Item == 'ArmorCrusaderTrinket_DO' || @.Item == 'ArmorCaptainBelt_DO' || @.Item == 'ArmorBogCultistBelt_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'SpearStone_DO' || @.Item == 'SpearBronze_DO' || @.Item == 'SpearSilver_DO' || @.Item == 'SpearBlackmetal_DO' || @.Item == 'SpearMist_DO' || @.Item == 'SpearFlametal_DO' || @.Item == 'ChakramBronze_DO' || @.Item == 'ChakramIron_DO' || @.Item == 'ChakramBlackmetal_DO' || @.Item == 'ChakramFlametal_DO' || @.Item == 'GladiusBronze_DO' || @.Item == 'GladiusIron_DO' || @.Item == 'GladiusSilver_DO' || @.Item == 'GladiusBlackmetal_DO' || @.Item == 'GladiusMist_DO' || @.Item == 'GladiusFlametal_DO' || @.Item == 'GladiusBloodgold_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'KatanaHeavyBronze_DO' || @.Item == 'KatanaHeavySilver_DO' || @.Item == 'KatanaHeavyBlackmetal_DO' || @.Item == 'KatanaHeavyFlametal_DO' || @.Item == 'KatanaHeavyPetal_DO' || @.Item == 'ClubHeavyBoneDO' || @.Item == 'ClubHeavyIronDO' || @.Item == 'ClubHeavySilverDO' || @.Item == 'ClubHeavyWukongDO' || @.Item == 'ClubHeavyFlametalDO' || @.Item == 'ScytheHeavyBronze_DO' || @.Item == 'ScytheHeavyIron_DO' || @.Item == 'ScytheHeavyBlackmetal_DO' || @.Item == 'ScytheHeavyFlametal_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'DaggerDualBone_DO' || @.Item == 'DaggerDualBronze_DO' || @.Item == 'DaggerDualIron_DO' || @.Item == 'DaggerDualBlackmetal_DO' || @.Item == 'DaggerDualFlametal_DO' || @.Item == 'ClawDualBoneDO' || @.Item == 'ClawDualIronDO' || @.Item == 'ClawDualSilverDO' || @.Item == 'ClawDualBlackmetalDO' || @.Item == 'ClawDualFlametalDO' || @.Item == 'OffhandThrowingKnifeFlint_DO' || @.Item == 'OffhandThrowingKnifeBronze_DO' || @.Item == 'OffhandThrowingKnifeSilver_DO' || @.Item == 'OffhandThrowingShurikenIron_DO' || @.Item == 'OffhandThrowingShurikenBlackmetal_DO' || @.Item == 'OffhandThrowingShurikenFlametal_DO' || @.Item == 'OffhandThrowingJavelinWood_DO' || @.Item == 'OffhandThrowingJavelinIron_DO' || @.Item == 'OffhandThrowingJavelinSilver_DO' || @.Item == 'OffhandThrowingJavelinBlackmetal_DO' || @.Item == 'OffhandThrowingJavelinFlametal_DO' || @.Item == 'OffhandThrowingJavelinBloodgold_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorMinerHelmet_DO' || @.Item == 'ArmorMinerChest_DO' || @.Item == 'ArmorMinerLegs_DO' || @.Item == 'ArmorPlagueHelmet_DO' || @.Item == 'ArmorPlagueChest_DO' || @.Item == 'ArmorPlagueLegs_DO' || @.Item == 'ArmorPlagueCape_DO' || @.Item == 'ArmorSailorHelmet_DO' || @.Item == 'ArmorSailorChest_DO' || @.Item == 'ArmorSailorLegs_DO' || @.Item == 'ArmorSailorCape_DO' || @.Item == 'ArmorMinerBag_DO' || @.Item == 'ArmorMinerBelt_DO' || @.Item == 'ArmorPlagueBelt_DO' || @.Item == 'ArmorSailorBelt_DO' || @.Item == 'ArmorSailorTrinket_DO' || @.Item == 'PickaxeDualMinerBronze_DO' || @.Item == 'PickaxeDualMinerIron_DO' || @.Item == 'PickaxeDualMinerBlackmetal_DO' || @.Item == 'PickaxeDualMinerFlametal_DO' || @.Item == 'BombMinerDynamite_DO' || @.Item == 'BombPlague_DO' || @.Item == 'SyringePlagueHeal_DO' || @.Item == 'ToolSignalBoarding_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorForestSentinelHelmet_DO' || @.Item == 'ArmorForestSentinelChest_DO' || @.Item == 'ArmorForestSentinelLegs_DO' || @.Item == 'ArmorForestSentinelCape_DO' || @.Item == 'ArmorFrostpeakHarrierHelmet_DO' || @.Item == 'ArmorFrostpeakHarrierChest_DO' || @.Item == 'ArmorFrostpeakHarrierLegs_DO' || @.Item == 'ArmorGoldenStriderHelmet_DO' || @.Item == 'ArmorGoldenStriderChest_DO' || @.Item == 'ArmorGoldenStriderLegs_DO' || @.Item == 'ArmorSapphireFalconHelmet_DO' || @.Item == 'ArmorSapphireFalconChest_DO' || @.Item == 'ArmorSapphireFalconLegs_DO' || @.Item == 'ArmorNocturneArrowHelmet_DO' || @.Item == 'ArmorNocturneArrowChest_DO' || @.Item == 'ArmorNocturneArrowLegs_DO' || @.Item == 'ArmorNocturneArrowCape_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorAshenExileHelmet_DO' || @.Item == 'ArmorAshenExileChest_DO' || @.Item == 'ArmorAshenExileLegs_DO' || @.Item == 'ArmorGraveMercenaryHelmet_DO' || @.Item == 'ArmorGraveMercenaryChest_DO' || @.Item == 'ArmorGraveMercenaryLegs_DO' || @.Item == 'ArmorDreadRenegadeHelmet_DO' || @.Item == 'ArmorDreadRenegadeChest_DO' || @.Item == 'ArmorDreadRenegadeLegs_DO' || @.Item == 'ArmorDemonHunterHelmet_DO' || @.Item == 'ArmorDemonHunterChest_DO' || @.Item == 'ArmorDemonHunterLegs_DO' || @.Item == 'ArmorForestSentinelQuiver_DO' || @.Item == 'ArmorFrostpeakHarrierQuiver_DO' || @.Item == 'ArmorGoldenStriderQuiver_DO' || @.Item == 'ArmorSapphireFalconQuiver_DO' || @.Item == 'ArmorNocturneArrowQuiver_DO' || @.Item == 'ArmorAshenExileQuiver_DO' || @.Item == 'ArmorGraveMercenaryQuiver_DO' || @.Item == 'ArmorDreadRenegadeQuiver_DO' || @.Item == 'ArmorDemonHunterQuiver_DO' || @.Item == 'ArmorForestSentinelBelt_DO' || @.Item == 'ArmorFrostpeakHarrierTrinket_DO' || @.Item == 'ArmorSapphireFalconUtility_DO' || @.Item == 'ArmorAshenExileTrinket_DO' || @.Item == 'ArmorGraveMercenaryBag_DO' || @.Item == 'ArmorDemonHunterTrinket_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'SlingshotMeadows_DO' || @.Item == 'SlingshotBlackforest_DO' || @.Item == 'SlingshotSwamp_DO' || @.Item == 'SlingshotPlains_DO' || @.Item == 'SlingshotAshlands_DO' || @.Item == 'OffhandCrossbowBlackforest_DO' || @.Item == 'OffhandCrossbowMountain_DO' || @.Item == 'OffhandCrossbowMistlands_DO' || @.Item == 'OffhandCrossbowAshlands_DO' || @.Item == 'BowForestSentinel_DO' || @.Item == 'BowFrostpeakHarrier_DO' || @.Item == 'BowNocturneArrow_DO' || @.Item == 'BowGoldenStrider_DO' || @.Item == 'BowSapphireFalcon_DO' || @.Item == 'BowAshenExile_DO' || @.Item == 'CrossbowDemonHunter_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'BowEvoCoreBlackforest_DO' || @.Item == 'BowEvoCoreSwamp_DO' || @.Item == 'BowEvoCoreMountain_DO' || @.Item == 'BowEvoCorePlains_DO' || @.Item == 'BowEvoCoreMistlands_DO' || @.Item == 'BowEvoCoreAshlandsBlood_DO' || @.Item == 'BowEvoCoreAshlandsNature_DO' || @.Item == 'BowEvoCoreAshlandsLightning_DO' || @.Item == 'CrossbowEvoCoreBlackforest_DO' || @.Item == 'CrossbowEvoCoreSwamp_DO' || @.Item == 'CrossbowEvoCoreMountain_DO' || @.Item == 'CrossbowEvoCorePlains_DO' || @.Item == 'CrossbowEvoCoreMistlands_DO' || @.Item == 'CrossbowEvoCoreAshlandsBlood_DO' || @.Item == 'CrossbowEvoCoreAshlandsNature_DO' || @.Item == 'CrossbowEvoCoreAshlandsLightning_DO' || @.Item == 'CrossbowEvoRenegadeBlackforest_DO' || @.Item == 'CrossbowEvoRenegadeSwamp_DO' || @.Item == 'CrossbowEvoRenegadeMountain_DO' || @.Item == 'CrossbowEvoRenegadePlains_DO' || @.Item == 'CrossbowEvoRenegadeMistlands_DO' || @.Item == 'CrossbowEvoRenegadeAshlandsSpirit_DO' || @.Item == 'CrossbowEvoRenegadeAshlandsFrost_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorTotemcallerHelmet_DO' || @.Item == 'ArmorTotemcallerChest_DO' || @.Item == 'ArmorTotemcallerLegs_DO' || @.Item == 'ArmorTotemcallerCape_DO' || @.Item == 'ArmorMushroomcallerHelmet_DO' || @.Item == 'ArmorMushroomcallerChest_DO' || @.Item == 'ArmorMushroomcallerLegs_DO' || @.Item == 'ArmorMushroomcallerCape_DO' || @.Item == 'ArmorDeathcallerHelmet_DO' || @.Item == 'ArmorDeathcallerChest_DO' || @.Item == 'ArmorDeathcallerLegs_DO' || @.Item == 'ArmorDeathcallerCape_DO' || @.Item == 'ArmorFrostcallerHelmet_DO' || @.Item == 'ArmorFrostcallerChest_DO' || @.Item == 'ArmorFrostcallerLegs_DO' || @.Item == 'ArmorFrostcallerCape_DO' || @.Item == 'ArmorFirecallerHelmet_DO' || @.Item == 'ArmorFirecallerChest_DO' || @.Item == 'ArmorFirecallerLegs_DO' || @.Item == 'ArmorFirecallerCape_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorStonecallerHelmet_DO' || @.Item == 'ArmorStonecallerChest_DO' || @.Item == 'ArmorStonecallerLegs_DO' || @.Item == 'ArmorStonecallerCape_DO' || @.Item == 'ArmorWindcallerHelmet_DO' || @.Item == 'ArmorWindcallerChest_DO' || @.Item == 'ArmorWindcallerLegs_DO' || @.Item == 'ArmorWindcallerCape_DO' || @.Item == 'ArmorLightcallerHelmet_DO' || @.Item == 'ArmorLightcallerChest_DO' || @.Item == 'ArmorLightcallerLegs_DO' || @.Item == 'ArmorLightcallerCape_DO' || @.Item == 'ArmorStormcallerHelmet_DO' || @.Item == 'ArmorStormcallerChest_DO' || @.Item == 'ArmorStormcallerLegs_DO' || @.Item == 'ArmorStormcallerCape_DO' || @.Item == 'ArmorBloodcallerHelmet_DO' || @.Item == 'ArmorBloodcallerChest_DO' || @.Item == 'ArmorBloodcallerLegs_DO' || @.Item == 'ArmorBloodcallerCape_DO')]",
+      "Action": "Remove"
+    },
+    {
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorMushroomcallerTome_DO' || @.Item == 'ArmorDeathcallerTome_DO' || @.Item == 'ArmorFrostcallerTome_DO' || @.Item == 'ArmorFirecallerTome_DO' || @.Item == 'ArmorStonecallerTome_DO' || @.Item == 'ArmorLightcallerTome_DO' || @.Item == 'ArmorStormcallerTome_DO' || @.Item == 'ArmorTotemcallerUtility_DO' || @.Item == 'ArmorWindcallerUtility_DO' || @.Item == 'ArmorBloodcallerTrinket_DO' || @.Item == 'ArmorInspirationTrinketBlackforest_DO' || @.Item == 'ArmorInspirationTrinketSwamp_DO' || @.Item == 'ArmorInspirationTrinketMountain_DO' || @.Item == 'ArmorInspirationTrinketPlains_DO' || @.Item == 'ArmorInspirationTrinketMistlands_DO' || @.Item == 'ArmorInspirationTrinketAshlands_DO' || @.Item == 'StaffMushroomcallerMushroom_DO' || @.Item == 'StaffTotemcallerTotem_DO' || @.Item == 'StaffTotemcallerBoomerang_DO' || @.Item == 'StaffDeathcallerBlaster_DO' || @.Item == 'StaffFrostcallerShotgun_DO' || @.Item == 'BowFrostcallerIce_DO' || @.Item == 'StaffFirecallerBlaster_DO' || @.Item == 'StaffFirecallerRing_DO' || @.Item == 'StaffStonecallerBurst_DO' || @.Item == 'StaffLightcallerHeal_DO' || @.Item == 'StaffLightcallerSphere_DO' || @.Item == 'StaffWindcallerBuff_DO' || @.Item == 'StaffStormcallerShocker_DO' || @.Item == 'StaffStormcallerSphere_DO' || @.Item == 'StaffBloodcallerHeal_DO' || @.Item == 'StaffBloodcallerShotgun_DO')]",
+      "Action": "Remove"
+    },
+
+    {
+      "Path": "$.RestrictedItems",
+      "Action": "AppendAll",
+      "Value": [
+        "neckhelm", "neckchest", "necklegs", "chiefhelmboar", "chiefhelmdeer", "chiefchest", "chieflegs",
+        "bronzetrollhelm", "trollchest", "trolllegs", "heavybronzehelm", "heavybronzechest", "heavybronzelegs",
+        "ancienthelm", "ancientchest", "ancientlegs", "trollhelm", "knighthelm", "knightchest", "knightlegs",
+        "swamphelm", "swampchest", "swamplegs", "ancientironhelm", "ancientironchest", "ancientironlegs",
+        "heavywolfhelm", "heavywolfchest", "heavywolflegs", "skoghelm", "skogchest", "skoglegs",
+        "norahchest", "norahlegs", "norahhelm", "norahhelmalt", "sven", "svenchest", "svenlegs",
+        "bphelm", "bpchest", "bplegs", "ss_lightwraithhelm", "ss_lightwraith", "ss_lightwraith_legs",
+        "ss_cape_lightwraith", "bonetitanhelm", "bonetitanchest", "bonetitanlegs", "bearhelm", "bearchest",
+        "bearlegs", "loxhunthelm", "loxhuntchest", "loxhuntlegs", "ss_barbhelm", "ss_barbchest", "ss_barblegs",
+        "obswolfhelm", "obswolfchest", "obswolflegs", "heavycarhelm", "heavycarchest", "heavycarlegs",
+        "frostmagehelm", "frostmagechest", "frostmagelegs", "druidhelm", "druidchest", "druidlegs",
+        "runeknighthelm", "runeknightchest", "runeknightlegs", "bearhelm2", "bearchest2", "bearlegs2",
+        "samuraihelm", "samuraichest", "samurailegs", "valkhelm", "valkchest", "valklegs",
+        "warlordhelm", "warlordchest", "warlordlegs", "ss_wraithhelm", "ss_wraithchest", "ss_wraithlegs",
+        "stjudehelm", "stjudechest", "stjudelegs", "heavybearhelm", "heavybearchest", "heavybearlegs",
+        "lagihelmalt", "lagichest", "lagipants", "ss_korokhelm", "ss_korokchest", "ss_koroklegs",
+        "ss_dragonlordhelm", "ss_dragonlordchest", "ss_dragonlordlegs", "trueskoghelm", "trueskogchest",
+        "trueskoglegs", "sven2", "sven3", "sven2chest", "sven2legs", "ss_frodehelm", "ss_frodechest",
+        "ss_frodelegs", "ss_storrhelm", "ss_storrchest", "ss_storrlegs", "wshelm", "wschest", "wslegs",
+        "ss_cape_boar", "ss_ashcape", "ss_serpentcape", "ss_storrcape", "ss_cape_bear",
+        "ChitinHelmet", "ChitinChest", "ChitinLegs", "ChitinCape",
+        "ArmorLegionaryHelmet_DO", "ArmorLegionaryChest_DO", "ArmorLegionaryLegs_DO",
+        "ArmorSilentThornHelmet_DO", "ArmorSilentThornChest_DO", "ArmorSilentThornLegs_DO",
+        "ArmorCrusaderHelmet_DO", "ArmorCrusaderChest_DO", "ArmorCrusaderLegs_DO", "ArmorCrusaderCape_DO",
+        "ArmorCaptainHelmet_DO", "ArmorCaptainChest_DO", "ArmorCaptainLegs_DO", "ArmorCaptainCape_DO",
+        "ArmorBogCultistHelmet_DO", "ArmorBogCultistChest_DO", "ArmorBogCultistLegs_DO", "ArmorBogCultistCape_DO",
+        "ArmorSnowTalonHelmet_DO", "ArmorSnowTalonChest_DO", "ArmorSnowTalonLegs_DO", "ArmorSnowTalonCape_DO",
+        "ArmorBlackJuggernautHelmet_DO", "ArmorBlackJuggernautChest_DO", "ArmorBlackJuggernautLegs_DO", "ArmorBlackJuggernautCape_DO",
+        "ArmorShogunHelmet_DO", "ArmorShogunChest_DO", "ArmorShogunLegs_DO", "ArmorShogunCape_DO",
+        "ArmorEmirHelmet_DO", "ArmorEmirChest_DO", "ArmorEmirLegs_DO", "ArmorEmirCape_DO",
+        "ArmorWukongHelmet_DO", "ArmorWukongChest_DO", "ArmorWukongLegs_DO", "ArmorWukongCape_DO",
+        "ArmorNocturneBladeHelmet_DO", "ArmorNocturneBladeChest_DO", "ArmorNocturneBladeLegs_DO", "ArmorNocturneBladeCape_DO",
+        "ArmorCharredWarlordHelmet_DO", "ArmorCharredWarlordChest_DO", "ArmorCharredWarlordLegs_DO", "ArmorCharredWarlordCape_DO",
+        "ArmorOniHelmet_DO", "ArmorOniChest_DO", "ArmorOniLegs_DO",
+        "ArmorLegionaryBelt_DO", "ArmorCrusaderBelt_DO", "ArmorCrusaderTrinket_DO", "ArmorCaptainBelt_DO", "ArmorBogCultistBelt_DO",
+        "SpearStone_DO", "SpearBronze_DO", "SpearSilver_DO", "SpearBlackmetal_DO", "SpearMist_DO", "SpearFlametal_DO",
+        "ChakramBronze_DO", "ChakramIron_DO", "ChakramBlackmetal_DO", "ChakramFlametal_DO",
+        "GladiusBronze_DO", "GladiusIron_DO", "GladiusSilver_DO", "GladiusBlackmetal_DO", "GladiusMist_DO", "GladiusFlametal_DO", "GladiusBloodgold_DO",
+        "KatanaHeavyBronze_DO", "KatanaHeavySilver_DO", "KatanaHeavyBlackmetal_DO", "KatanaHeavyFlametal_DO", "KatanaHeavyPetal_DO",
+        "ClubHeavyBoneDO", "ClubHeavyIronDO", "ClubHeavySilverDO", "ClubHeavyWukongDO", "ClubHeavyFlametalDO",
+        "ScytheHeavyBronze_DO", "ScytheHeavyIron_DO", "ScytheHeavyBlackmetal_DO", "ScytheHeavyFlametal_DO",
+        "DaggerDualBone_DO", "DaggerDualBronze_DO", "DaggerDualIron_DO", "DaggerDualBlackmetal_DO", "DaggerDualFlametal_DO",
+        "ClawDualBoneDO", "ClawDualIronDO", "ClawDualSilverDO", "ClawDualBlackmetalDO", "ClawDualFlametalDO",
+        "OffhandThrowingKnifeFlint_DO", "OffhandThrowingKnifeBronze_DO", "OffhandThrowingKnifeSilver_DO",
+        "OffhandThrowingShurikenIron_DO", "OffhandThrowingShurikenBlackmetal_DO", "OffhandThrowingShurikenFlametal_DO",
+        "OffhandThrowingJavelinWood_DO", "OffhandThrowingJavelinIron_DO", "OffhandThrowingJavelinSilver_DO",
+        "OffhandThrowingJavelinBlackmetal_DO", "OffhandThrowingJavelinFlametal_DO", "OffhandThrowingJavelinBloodgold_DO",
+        "ArmorMinerHelmet_DO", "ArmorMinerChest_DO", "ArmorMinerLegs_DO",
+        "ArmorPlagueHelmet_DO", "ArmorPlagueChest_DO", "ArmorPlagueLegs_DO", "ArmorPlagueCape_DO",
+        "ArmorSailorHelmet_DO", "ArmorSailorChest_DO", "ArmorSailorLegs_DO", "ArmorSailorCape_DO",
+        "ArmorMinerBag_DO", "ArmorMinerBelt_DO", "ArmorPlagueBelt_DO", "ArmorSailorBelt_DO", "ArmorSailorTrinket_DO",
+        "PickaxeDualMinerBronze_DO", "PickaxeDualMinerIron_DO", "PickaxeDualMinerBlackmetal_DO", "PickaxeDualMinerFlametal_DO",
+        "BombMinerDynamite_DO", "BombPlague_DO", "SyringePlagueHeal_DO", "ToolSignalBoarding_DO",
+        "ArmorForestSentinelHelmet_DO", "ArmorForestSentinelChest_DO", "ArmorForestSentinelLegs_DO", "ArmorForestSentinelCape_DO",
+        "ArmorFrostpeakHarrierHelmet_DO", "ArmorFrostpeakHarrierChest_DO", "ArmorFrostpeakHarrierLegs_DO",
+        "ArmorGoldenStriderHelmet_DO", "ArmorGoldenStriderChest_DO", "ArmorGoldenStriderLegs_DO",
+        "ArmorSapphireFalconHelmet_DO", "ArmorSapphireFalconChest_DO", "ArmorSapphireFalconLegs_DO",
+        "ArmorNocturneArrowHelmet_DO", "ArmorNocturneArrowChest_DO", "ArmorNocturneArrowLegs_DO", "ArmorNocturneArrowCape_DO",
+        "ArmorAshenExileHelmet_DO", "ArmorAshenExileChest_DO", "ArmorAshenExileLegs_DO",
+        "ArmorGraveMercenaryHelmet_DO", "ArmorGraveMercenaryChest_DO", "ArmorGraveMercenaryLegs_DO",
+        "ArmorDreadRenegadeHelmet_DO", "ArmorDreadRenegadeChest_DO", "ArmorDreadRenegadeLegs_DO",
+        "ArmorDemonHunterHelmet_DO", "ArmorDemonHunterChest_DO", "ArmorDemonHunterLegs_DO",
+        "ArmorForestSentinelQuiver_DO", "ArmorFrostpeakHarrierQuiver_DO", "ArmorGoldenStriderQuiver_DO",
+        "ArmorSapphireFalconQuiver_DO", "ArmorNocturneArrowQuiver_DO", "ArmorAshenExileQuiver_DO",
+        "ArmorGraveMercenaryQuiver_DO", "ArmorDreadRenegadeQuiver_DO", "ArmorDemonHunterQuiver_DO",
+        "ArmorForestSentinelBelt_DO", "ArmorFrostpeakHarrierTrinket_DO", "ArmorSapphireFalconUtility_DO",
+        "ArmorAshenExileTrinket_DO", "ArmorGraveMercenaryBag_DO", "ArmorDemonHunterTrinket_DO",
+        "SlingshotMeadows_DO", "SlingshotBlackforest_DO", "SlingshotSwamp_DO", "SlingshotPlains_DO", "SlingshotAshlands_DO",
+        "OffhandCrossbowBlackforest_DO", "OffhandCrossbowMountain_DO", "OffhandCrossbowMistlands_DO", "OffhandCrossbowAshlands_DO",
+        "BowForestSentinel_DO", "BowFrostpeakHarrier_DO", "BowNocturneArrow_DO",
+        "BowGoldenStrider_DO", "BowSapphireFalcon_DO", "BowAshenExile_DO", "CrossbowDemonHunter_DO",
+        "BowEvoCoreBlackforest_DO", "BowEvoCoreSwamp_DO", "BowEvoCoreMountain_DO", "BowEvoCorePlains_DO",
+        "BowEvoCoreMistlands_DO", "BowEvoCoreAshlandsBlood_DO", "BowEvoCoreAshlandsNature_DO", "BowEvoCoreAshlandsLightning_DO",
+        "CrossbowEvoCoreBlackforest_DO", "CrossbowEvoCoreSwamp_DO", "CrossbowEvoCoreMountain_DO", "CrossbowEvoCorePlains_DO",
+        "CrossbowEvoCoreMistlands_DO", "CrossbowEvoCoreAshlandsBlood_DO", "CrossbowEvoCoreAshlandsNature_DO", "CrossbowEvoCoreAshlandsLightning_DO",
+        "CrossbowEvoRenegadeBlackforest_DO", "CrossbowEvoRenegadeSwamp_DO", "CrossbowEvoRenegadeMountain_DO", "CrossbowEvoRenegadePlains_DO",
+        "CrossbowEvoRenegadeMistlands_DO", "CrossbowEvoRenegadeAshlandsSpirit_DO", "CrossbowEvoRenegadeAshlandsFrost_DO",
+        "ArmorTotemcallerHelmet_DO", "ArmorTotemcallerChest_DO", "ArmorTotemcallerLegs_DO", "ArmorTotemcallerCape_DO",
+        "ArmorMushroomcallerHelmet_DO", "ArmorMushroomcallerChest_DO", "ArmorMushroomcallerLegs_DO", "ArmorMushroomcallerCape_DO",
+        "ArmorDeathcallerHelmet_DO", "ArmorDeathcallerChest_DO", "ArmorDeathcallerLegs_DO", "ArmorDeathcallerCape_DO",
+        "ArmorFrostcallerHelmet_DO", "ArmorFrostcallerChest_DO", "ArmorFrostcallerLegs_DO", "ArmorFrostcallerCape_DO",
+        "ArmorFirecallerHelmet_DO", "ArmorFirecallerChest_DO", "ArmorFirecallerLegs_DO", "ArmorFirecallerCape_DO",
+        "ArmorStonecallerHelmet_DO", "ArmorStonecallerChest_DO", "ArmorStonecallerLegs_DO", "ArmorStonecallerCape_DO",
+        "ArmorWindcallerHelmet_DO", "ArmorWindcallerChest_DO", "ArmorWindcallerLegs_DO", "ArmorWindcallerCape_DO",
+        "ArmorLightcallerHelmet_DO", "ArmorLightcallerChest_DO", "ArmorLightcallerLegs_DO", "ArmorLightcallerCape_DO",
+        "ArmorStormcallerHelmet_DO", "ArmorStormcallerChest_DO", "ArmorStormcallerLegs_DO", "ArmorStormcallerCape_DO",
+        "ArmorBloodcallerHelmet_DO", "ArmorBloodcallerChest_DO", "ArmorBloodcallerLegs_DO", "ArmorBloodcallerCape_DO",
+        "ArmorMushroomcallerTome_DO", "ArmorDeathcallerTome_DO", "ArmorFrostcallerTome_DO", "ArmorFirecallerTome_DO",
+        "ArmorStonecallerTome_DO", "ArmorLightcallerTome_DO", "ArmorStormcallerTome_DO",
+        "ArmorTotemcallerUtility_DO", "ArmorWindcallerUtility_DO", "ArmorBloodcallerTrinket_DO",
+        "ArmorInspirationTrinketBlackforest_DO", "ArmorInspirationTrinketSwamp_DO", "ArmorInspirationTrinketMountain_DO",
+        "ArmorInspirationTrinketPlains_DO", "ArmorInspirationTrinketMistlands_DO", "ArmorInspirationTrinketAshlands_DO",
+        "StaffMushroomcallerMushroom_DO", "StaffTotemcallerTotem_DO", "StaffTotemcallerBoomerang_DO", "StaffDeathcallerBlaster_DO",
+        "StaffFrostcallerShotgun_DO", "BowFrostcallerIce_DO", "StaffFirecallerBlaster_DO", "StaffFirecallerRing_DO",
+        "StaffStonecallerBurst_DO", "StaffLightcallerHeal_DO", "StaffLightcallerSphere_DO", "StaffWindcallerBuff_DO",
+        "StaffStormcallerShocker_DO", "StaffStormcallerSphere_DO", "StaffBloodcallerHeal_DO", "StaffBloodcallerShotgun_DO"
+      ]
+    }
+  ]
+}

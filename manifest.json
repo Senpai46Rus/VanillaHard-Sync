@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16 00:42:08",
-  "totalFiles": 541,
+  "updatedAt": "2026-12-16 01:37:48",
+  "totalFiles": 542,
   "files": [
     {
       "path": ".doorstop_version",
@@ -306,8 +306,8 @@
     {
       "path": "BepInEx/config/randyknapp.mods.epicloot.cfg",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/randyknapp.mods.epicloot.cfg",
-      "hash": "4708B370F9634D9E8CF3074B04A1E5594E7EBF38F6F10B58BC76CB50BFDDA94E",
-      "size": 127212,
+      "hash": "6D1E0A07AB2EC1E7FA96F78442A2384439FD94F8F59DF44E951AB44D51FA8A92",
+      "size": 127195,
       "keepPlayerChanges": true
     },
     {
@@ -1624,6 +1624,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/EpicLoot/BountySaves/randyknapp.mods.epicloot.BountyLedger.56411021.dat",
       "hash": "EA53594FACA167465FE4F9D4E954E30D13AB4FFC189B584D8735F5E4E8E64AA4",
       "size": 83,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/EpicLoot/patches/remove_disabled_gear.json",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/EpicLoot/patches/remove_disabled_gear.json",
+      "hash": "DE76C804512B779CCAD9C6C88F9BEF176890D7181185B9E752A9F444AFC748EA",
+      "size": 31412,
       "keepPlayerChanges": true
     },
     {
