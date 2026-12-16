@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 16:18:15",
+  "updatedAt": "2026-12-16 20:57:06",
   "totalFiles": 542,
   "files": [
     {
@@ -369,8 +369,8 @@
     {
       "path": "BepInEx/config/southsil.SouthsilArmor.cfg",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/southsil.SouthsilArmor.cfg",
-      "hash": "2B8115F4614ED337ACBAEC6493239AA0588127B55372598EA1DBAE695E2A9296",
-      "size": 729324,
+      "hash": "306C27BC104EC6841D3319B5C555099CA73D75ECFBCAC5576DC72E8070CD7B9B",
+      "size": 621696,
       "keepPlayerChanges": true
     },
     {
@@ -733,8 +733,8 @@
     {
       "path": "BepInEx/plugins/Mod_Hard_Ward.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Mod_Hard_Ward.dll",
-      "hash": "DFB0D3AFE0A668D7DCC04598F4B4428A1448D4B24C99CAC2D6AF5B07AC5FF7E5",
-      "size": 53760,
+      "hash": "A14512CB7694D29916CE41B4CE78DCFEC9695F064513D628CF081A132416A79A",
+      "size": 55296,
       "keepPlayerChanges": false
     },
     {
@@ -784,13 +784,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/SouthsilArmor.dll",
       "hash": "617D114ABE8DFA847B8F78F5D62DEB7F3B32C2E6EB7588BE7F80230699A67658",
       "size": 95097856,
-      "keepPlayerChanges": false
-    },
-    {
-      "path": "BepInEx/plugins/SouthsilArmorRussian.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/SouthsilArmorRussian.dll",
-      "hash": "7CECFE5ABF0B2E0C764D20FCF622A8CBB9D706390734BF22ADC49206E5870E51",
-      "size": 48640,
       "keepPlayerChanges": false
     },
     {
@@ -852,15 +845,15 @@
     {
       "path": "BepInEx/plugins/VanillaHardGuard_Strazh.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardGuard_Strazh.dll",
-      "hash": "139D7B9E9539787EE24E4326E937681E53B498DAC628A77DFEB431EC644D5F37",
-      "size": 32768,
+      "hash": "0B93747F49D7326A4C9AF1B8F36137DF390AF91ECE09C8C0553B158B59B225C3",
+      "size": 34304,
       "keepPlayerChanges": false
     },
     {
       "path": "BepInEx/plugins/VanillaHardPatchServer.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardPatchServer.dll",
-      "hash": "0F8F73B8240A5876FB2A251F47ADB6F5CEEFA24C09A3FEFB5209729DB0A29B60",
-      "size": 60928,
+      "hash": "6DAC02C20DA6D8130F8E34051024CA47ECBDE8998C22BF99CE03C7B31E116B27",
+      "size": 62464,
       "keepPlayerChanges": false
     },
     {
@@ -3626,6 +3619,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Translations/Russian/russian.json",
       "hash": "4BBA5A75AE667B1ED9C81119C5F0E8529513836781B5BA185390991857FDDABF",
       "size": 66,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/Translations/Russian/SouthsilArmor.Russian.json",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Translations/Russian/SouthsilArmor.Russian.json",
+      "hash": "E4414A94248A632C46147154E55F7E907B7CFB7FDD21DB4F949251747BBD0C43",
+      "size": 31376,
       "keepPlayerChanges": false
     },
     {
