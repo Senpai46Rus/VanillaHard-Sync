@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18 02:53:54",
-  "totalFiles": 543,
+  "updatedAt": "2026-12-18 17:46:58",
+  "totalFiles": 545,
   "files": [
     {
       "path": ".doorstop_version",
@@ -420,6 +420,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/ValheimMods.SettingsWindow.cfg",
       "hash": "1006FBF841FADE9AAC829B8BFAF306AC7FFCB30EE821BFF8A3CF8305F52BD49A",
       "size": 731,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/vanillahard.vh_terrain.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/vanillahard.vh_terrain.cfg",
+      "hash": "95B6BF6F491CC40F43CCE570A03EA3E5255790A777E5620E19192D38817C09C1",
+      "size": 6824,
       "keepPlayerChanges": true
     },
     {
@@ -917,6 +924,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_Plant_Relax.dll",
       "hash": "518C83CF42048E05701C615C3F640E5C477FACA851BC6BC8E1684DA3A37CB173",
       "size": 17408,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/VH_Terrain.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_Terrain.dll",
+      "hash": "DBAC7BBD0958B38768BCA93E02DF8184DA158400F478F1125775E50CB1BD280D",
+      "size": 28160,
       "keepPlayerChanges": false
     },
     {
