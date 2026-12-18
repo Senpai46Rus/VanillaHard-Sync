@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17 12:54:36",
-  "totalFiles": 542,
+  "updatedAt": "2026-12-18 02:53:54",
+  "totalFiles": 543,
   "files": [
     {
       "path": ".doorstop_version",
@@ -63,6 +63,20 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/alias.yaml",
       "hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
       "size": 0,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/Azumatt.FastLink.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/Azumatt.FastLink.cfg",
+      "hash": "C7114F123356ACEC93EDB340686D9F29A5E063A61284901004D5CA8BA0AB23DE",
+      "size": 4153,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/Azumatt.FastLink_servers.yml",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/Azumatt.FastLink_servers.yml",
+      "hash": "688D5984DB1E830327CA2037A57B03F0D79ED552535E76A8A9F9B6B0CA96DDC6",
+      "size": 88,
       "keepPlayerChanges": true
     },
     {
@@ -147,13 +161,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.orianaventure.mod.WorldAdvancementProgression.cfg",
       "hash": "B5E3EF0196D63AB3E9C2B427F405C1A4B02FDC52CD34CAF4E3B1E06D480359C0",
       "size": 13251,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/dedryx.quickserverconnect.cfg",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/dedryx.quickserverconnect.cfg",
-      "hash": "AD09D883AE477F120C39BD8C07B0A383DE1F153EB536FEC23F2DA8B8F32E175A",
-      "size": 655,
       "keepPlayerChanges": true
     },
     {
@@ -682,6 +689,13 @@
       "keepPlayerChanges": false
     },
     {
+      "path": "BepInEx/plugins/FastLink.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/FastLink.dll",
+      "hash": "D2AD389E3A7E546C0A0EF98C4B903CE0BB1F8E6F401EEDFA6FCF6497128229A7",
+      "size": 890880,
+      "keepPlayerChanges": false
+    },
+    {
       "path": "BepInEx/plugins/ForgeOfTruePotential.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/ForgeOfTruePotential.dll",
       "hash": "C6423CB3570678534E0D5BC7E0E40E1056FEDD212BF43449D41E4B2133810CA4",
@@ -726,8 +740,8 @@
     {
       "path": "BepInEx/plugins/kg.Marketplace.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/kg.Marketplace.dll",
-      "hash": "1C6E1B0C7F1972281671FC7DE793D2A58B09EC5A17C5875B2868A85DA2FE550D",
-      "size": 9695744,
+      "hash": "1D4207419168A31DE956F7222D331C35945FBB7D3A846E66BDE40758B4A1D36E",
+      "size": 10825728,
       "keepPlayerChanges": false
     },
     {
@@ -763,13 +777,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/QualityGlowFix.dll",
       "hash": "893B1572D108398B13F7F43563AD70134341C68F2A6801F5C50228A6BB85A0A7",
       "size": 22016,
-      "keepPlayerChanges": false
-    },
-    {
-      "path": "BepInEx/plugins/QuickServerConnect.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/QuickServerConnect.dll",
-      "hash": "130343CAF8E25881831CF11C8FA815DBF4B9B8B4A01AFB3E9CA412B422AC1A4D",
-      "size": 14848,
       "keepPlayerChanges": false
     },
     {
@@ -852,8 +859,8 @@
     {
       "path": "BepInEx/plugins/VanillaHardPatchServer.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardPatchServer.dll",
-      "hash": "C8903C53166E894CDE894E65DC4D6E7F457B4861C3C8A41B5FC7CC436669DE8D",
-      "size": 62976,
+      "hash": "EA6DDE24681D2A22263BC7AB5A7C99103A729CBB8C85402BD0E804C81BD0A767",
+      "size": 64512,
       "keepPlayerChanges": false
     },
     {
