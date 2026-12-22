@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22 08:53:52",
-  "totalFiles": 546,
+  "updatedAt": "2026-12-22 15:56:40",
+  "totalFiles": 547,
   "files": [
     {
       "path": ".doorstop_version",
@@ -434,6 +434,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/vapok.mods.adventurebackpacks.cfg",
       "hash": "E7767F29C41CE0A2984CE5BCCCBB0E8AD53FF80A218FBB1CF6E27E56F7362253",
       "size": 76886,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/VH_ClonedItems.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VH_ClonedItems.cfg",
+      "hash": "86E277146667BE51CBE0576D418F29C5BDC5A9B4664D497BFFF4CCEF504C01B8",
+      "size": 5518,
       "keepPlayerChanges": true
     },
     {
