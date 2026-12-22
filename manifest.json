@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22 02:59:28",
-  "totalFiles": 545,
+  "updatedAt": "2026-12-22 08:53:52",
+  "totalFiles": 546,
   "files": [
     {
       "path": ".doorstop_version",
@@ -917,6 +917,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VentureValheim.Progression.dll",
       "hash": "DAE4803861E763242D52A08B86806FAE5DAD2694A6713EBE86A747B26CC2685A",
       "size": 83968,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/VH_ItemCloner.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_ItemCloner.dll",
+      "hash": "E9E45E701CACC02F6F325AE288A2944CA26A1134CCBDA7DDBBE72A5F94B50F22",
+      "size": 11264,
       "keepPlayerChanges": false
     },
     {
