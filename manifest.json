@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 15:56:40",
+  "updatedAt": "2026-12-22 18:05:45",
   "totalFiles": 547,
   "files": [
     {
@@ -439,8 +439,8 @@
     {
       "path": "BepInEx/config/VH_ClonedItems.cfg",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VH_ClonedItems.cfg",
-      "hash": "86E277146667BE51CBE0576D418F29C5BDC5A9B4664D497BFFF4CCEF504C01B8",
-      "size": 5518,
+      "hash": "D36541E2F964FEA5DA8AE23803D60E4B92CB23402B4FAB96E3C43EDC800E2F71",
+      "size": 5392,
       "keepPlayerChanges": true
     },
     {
@@ -929,8 +929,8 @@
     {
       "path": "BepInEx/plugins/VH_ItemCloner.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_ItemCloner.dll",
-      "hash": "E9E45E701CACC02F6F325AE288A2944CA26A1134CCBDA7DDBBE72A5F94B50F22",
-      "size": 11264,
+      "hash": "58FBB6065411B1B7E1501DB21FDAA37AB9988FFEFD0961416189B629F22F3887",
+      "size": 13312,
       "keepPlayerChanges": false
     },
     {
