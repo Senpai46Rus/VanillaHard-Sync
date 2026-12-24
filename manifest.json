@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23 20:12:22",
-  "totalFiles": 547,
+  "updatedAt": "2026-12-24 16:55:25",
+  "totalFiles": 551,
   "files": [
     {
       "path": ".doorstop_version",
@@ -43,6 +43,13 @@
       "hash": "42287F4B8A3A3607F5E7F026657D022DA69BC678385986BACE3D7C4979321EDF",
       "size": 31392,
       "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/config/advize.PlantEverything.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/advize.PlantEverything.cfg",
+      "hash": "CEFD349A4D2D9946DF0ACBCF96E903A9DC3DFB77D0E8C874C5C57D19D56844AC",
+      "size": 24664,
+      "keepPlayerChanges": true
     },
     {
       "path": "BepInEx/config/advize.StumpsRegrow.cfg",
@@ -133,6 +140,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.catosvalheim.anticheat.cfg",
       "hash": "5CEBF1AD626FD1FB94E1CCA197D466E0231B37FC2F3E0952211D6BA3F9289B4A",
       "size": 2724,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/com.custom.modhardward.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.custom.modhardward.cfg",
+      "hash": "C67AE5533A2D86534BACC74AA1E38A220FE5E2BC5E191CB1E539975D0402E438",
+      "size": 15392,
       "keepPlayerChanges": true
     },
     {
@@ -612,6 +626,13 @@
       "keepPlayerChanges": false
     },
     {
+      "path": "BepInEx/plugins/Advize_PlantEverything.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Advize_PlantEverything.dll",
+      "hash": "AE6F90220AC138E9CC90DEEFA530E934007DE4BF899B4AC51712525E268F6147",
+      "size": 260096,
+      "keepPlayerChanges": false
+    },
+    {
       "path": "BepInEx/plugins/Advize_StumpsRegrow.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Advize_StumpsRegrow.dll",
       "hash": "891B3906299F02D978F3B1EAF5AB18098BD57DB513A7BFB5A83A7A6EB9BC2E21",
@@ -761,7 +782,7 @@
     {
       "path": "BepInEx/plugins/Mod_Hard_Ward.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Mod_Hard_Ward.dll",
-      "hash": "15BF3AB854F2874F95701C86FE922AE96920EF63B221BDA84DAB3B10D5BCAFBE",
+      "hash": "9AC0716F1217C8FE31F8CE8FDEE9D992EE4D4EF5B1A627C5A407E4EC1B1931A6",
       "size": 64000,
       "keepPlayerChanges": false
     },
@@ -936,8 +957,8 @@
     {
       "path": "BepInEx/plugins/VH_Plant_Relax.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_Plant_Relax.dll",
-      "hash": "518C83CF42048E05701C615C3F640E5C477FACA851BC6BC8E1684DA3A37CB173",
-      "size": 17408,
+      "hash": "540FE50C31ABB02075C812A90A3BF54BDD0968B9B643DECC6BAEA4EA2E73BAF5",
+      "size": 19456,
       "keepPlayerChanges": false
     },
     {
@@ -1001,6 +1022,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/Marketplace_KGChat_Emojis/spritesheet_original.png",
       "hash": "7422A0D3FE83246764E2F5AC5475544B4CE64995F5FEE742BB32B4EB9ACC07B4",
       "size": 609722,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/PlantEverything/russian_PlantEverything.json",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/PlantEverything/russian_PlantEverything.json",
+      "hash": "2675FCDBFC762D23BBCFE5CFFD3381B37B124EB2913426FE3894671DB6FA7CCA",
+      "size": 5237,
       "keepPlayerChanges": true
     },
     {
