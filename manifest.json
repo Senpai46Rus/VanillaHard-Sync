@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 16:55:25",
+  "updatedAt": "2026-12-24 23:50:25",
   "totalFiles": 551,
   "files": [
     {
@@ -950,8 +950,8 @@
     {
       "path": "BepInEx/plugins/VH_ItemCloner.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_ItemCloner.dll",
-      "hash": "E81832F60F7E1E7D90819ACA3B853F63674AC2AAA03725082D14E796CD774B9C",
-      "size": 13824,
+      "hash": "89F9CC9CC1A7F0C6DFBCE3FA689567B136C992F332FFB02CEF10F49B15F3233A",
+      "size": 21504,
       "keepPlayerChanges": false
     },
     {
