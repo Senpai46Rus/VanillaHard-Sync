@@ -1,12 +1,19 @@
 {
-  "updatedAt": "2026-12-25 06:41:20",
-  "totalFiles": 547,
+  "updatedAt": "2026-12-25 08:49:34",
+  "totalFiles": 548,
   "files": [
     {
       "path": ".doorstop_version",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/.doorstop_version",
       "hash": "AAB86E1DB7618EE7D82B374862D73B7494E0267FA201410012A775DE66F5EABA",
       "size": 5,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": ".gitattributes",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/.gitattributes",
+      "hash": "8B9C3028D6467FF3BE7C793141927841D70F47F52D0590677438F488CA154992",
+      "size": 9,
       "keepPlayerChanges": false
     },
     {
