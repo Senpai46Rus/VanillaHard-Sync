@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24 23:50:25",
-  "totalFiles": 551,
+  "updatedAt": "2026-12-25 03:00:18",
+  "totalFiles": 547,
   "files": [
     {
       "path": ".doorstop_version",
@@ -168,6 +168,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.orianaventure.mod.LocationReset.cfg",
       "hash": "04E08F0BE24A3A96C7BD30B6399B3878F7D62366EA2DDB65E6BE27B416DA586C",
       "size": 4745,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/com.orianaventure.mod.VentureFloatingItems.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/com.orianaventure.mod.VentureFloatingItems.cfg",
+      "hash": "B9E95D1D397470481371E4E8A71E29349A84FC87CC8FEB8469EB9DA5B1977954",
+      "size": 1482,
       "keepPlayerChanges": true
     },
     {
@@ -462,13 +469,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/virtuacode.valheim.trashitems.cfg",
       "hash": "F2B0323951E4DEFE843A7EE149A8A8FE0835952F3429EAB3B8ED245027D4318F",
       "size": 725,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/VitByr.VBDiving.cfg",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VitByr.VBDiving.cfg",
-      "hash": "97741A73A62DDC0B18606074530F0319B7A4961DE88CA4BECC9BC34FE254EB08",
-      "size": 5115,
       "keepPlayerChanges": true
     },
     {
@@ -908,15 +908,15 @@
     {
       "path": "BepInEx/plugins/VanillaHardPatchServer_FIX.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardPatchServer_FIX.dll",
-      "hash": "D987D047BCA37D0F0CFBB0FF2B06369527E0C96577A685A0D4893573B6D1D573",
-      "size": 25600,
+      "hash": "611FF4CE0E67616D7D40226FD7C35D1459C26D3E14212B4AE36DA205A9E51506",
+      "size": 33792,
       "keepPlayerChanges": false
     },
     {
-      "path": "BepInEx/plugins/VBDiving.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VBDiving.dll",
-      "hash": "6ED3A3583BC9B1A6F7ADF87BAE3C3B93641184129ED6AEB86E515B043621EC7A",
-      "size": 116224,
+      "path": "BepInEx/plugins/VentureValheim.FloatingItems.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VentureValheim.FloatingItems.dll",
+      "hash": "D1CD997F647B16327697B42F710453F7E7E8DCF97ED61FD359DDEFC764D799DF",
+      "size": 15872,
       "keepPlayerChanges": false
     },
     {
@@ -957,8 +957,8 @@
     {
       "path": "BepInEx/plugins/VH_Plant_Relax.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_Plant_Relax.dll",
-      "hash": "540FE50C31ABB02075C812A90A3BF54BDD0968B9B643DECC6BAEA4EA2E73BAF5",
-      "size": 19456,
+      "hash": "ED24D51076377328C8E247026C57411ED96FE4B02D28C8C5B0ACEA54ADF6B347",
+      "size": 20480,
       "keepPlayerChanges": false
     },
     {
@@ -1939,13 +1939,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/StarLevelSystem/localizations/Vietnamese.json",
       "hash": "BE90C2249068B5E794C055AB8CBEE545F9EF744D4EC9EE1D0FC6C015404457FC",
       "size": 87674,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/VitByr/VBDiving/DiveEffects.yaml",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VitByr/VBDiving/DiveEffects.yaml",
-      "hash": "4C324486DB5E6A5CE4C93F7245DE57A02E534FBEDF82B138439120F095EE80FE",
-      "size": 3320,
       "keepPlayerChanges": true
     },
     {
@@ -3696,27 +3689,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/EpicLoot/baseconfig-backup/pre-0.16.0_20261201-022734/adventuredata.json",
       "hash": "2E308575FD933AB5CE1E17468D9D9185DE1272DC59979FA918B16023985F68FE",
       "size": 91691,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/VitByr/VBDiving/Monsters/RTDOcean.yaml",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VitByr/VBDiving/Monsters/RTDOcean.yaml",
-      "hash": "577A08427231611897772A51224A450AEB8BD72EAC9DCF9234B8EC2152FA3FB2",
-      "size": 904,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/VitByr/VBDiving/Monsters/SeaAnimal.yaml",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VitByr/VBDiving/Monsters/SeaAnimal.yaml",
-      "hash": "D12CE96EBE59DFE91759AD7EBF9E7F4869F5CFD653839CDB28A9941631E0276F",
-      "size": 539,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/VitByr/VBDiving/Monsters/Vanilla.yaml",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/VitByr/VBDiving/Monsters/Vanilla.yaml",
-      "hash": "EFC4AE050045C3224713726288BBA555EFD4515B639217912875632C1C288381",
-      "size": 2029,
       "keepPlayerChanges": true
     },
     {
