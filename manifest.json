@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26 04:35:28",
-  "totalFiles": 548,
+  "updatedAt": "2026-12-26 22:01:02",
+  "totalFiles": 545,
   "files": [
     {
       "path": ".doorstop_version",
@@ -262,13 +262,6 @@
       "keepPlayerChanges": true
     },
     {
-      "path": "BepInEx/config/item_stand_all_items.cfg",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/item_stand_all_items.cfg",
-      "hash": "A33BE94BBEB99A70423C23D0E995BD717D9606F496B9FE9532B7469B477A12A1",
-      "size": 1784,
-      "keepPlayerChanges": true
-    },
-    {
       "path": "BepInEx/config/MarketplaceAndServerNPCs.cfg",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/MarketplaceAndServerNPCs.cfg",
       "hash": "22B4241B780875D8F47C4AF7190E903A0813843E3BE3D3985FF93F8690085205",
@@ -301,13 +294,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/MidnightsFX.StarLevelSystem.cfg",
       "hash": "734DB228B90CFF69E409C73650B787EB98E80E57C060827B7D6EF3F98A46FB6F",
       "size": 48307,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/nova.chitinarmor.cfg",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/nova.chitinarmor.cfg",
-      "hash": "C05B43C4FB9213BFF108EE72C94EEF93D44DFBBF82185E26A6A7A6B8A2476770",
-      "size": 7305,
       "keepPlayerChanges": true
     },
     {
@@ -628,8 +614,8 @@
     {
       "path": "BepInEx/plugins/AdventureBackpacks.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/AdventureBackpacks.dll",
-      "hash": "3669E301174116ADC6E489951021C384D1B5ED43B9EC465956B623C946A3A968",
-      "size": 12652544,
+      "hash": "110E8A893DB78D6C7BC1EF1E9A1F872160B586605634377922632887D3549B1A",
+      "size": 12654080,
       "keepPlayerChanges": false
     },
     {
@@ -712,15 +698,15 @@
     {
       "path": "BepInEx/plugins/EpicLoot.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/EpicLoot.dll",
-      "hash": "BA6BF2B203A420DD58B8EF4E70F85BE154801361F03C8AE2EAD7DD9D7908BA22",
-      "size": 55516160,
+      "hash": "70170584B0A1B241A1FCC392ECFD2641B42D283BBB0D7D574232CDDBFC663155",
+      "size": 55525376,
       "keepPlayerChanges": false
     },
     {
       "path": "BepInEx/plugins/FarLands.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/FarLands.dll",
-      "hash": "D1B71083EA8BF8FEF7E187D7B42F94442A7B34DF43224F63ED31D794ECB84213",
-      "size": 2168320,
+      "hash": "0D599EAC1FDFD546FD39C192662094C1BDB477F54AD9859223509FA62C7B7782",
+      "size": 2671616,
       "keepPlayerChanges": false
     },
     {
@@ -770,13 +756,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/ImmersiveFirstPerson.dll",
       "hash": "85A93460BA16EACB032434CA01032A817AE93E208F8F6191F39BB6A129EC5D6B",
       "size": 73728,
-      "keepPlayerChanges": false
-    },
-    {
-      "path": "BepInEx/plugins/ItemStandAllItems.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/ItemStandAllItems.dll",
-      "hash": "DD4C8F984BE329DB1BA375DA0B06FFCF807BDFEE852CDB210FDCB4A1E6AF8A49",
-      "size": 70656,
       "keepPlayerChanges": false
     },
     {
@@ -838,15 +817,15 @@
     {
       "path": "BepInEx/plugins/StarLevelSystem.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/StarLevelSystem.dll",
-      "hash": "13CB72041295D5739405F8701B87C80FFAF9E8F3640F2D02198D6AEC19C82F41",
-      "size": 6026752,
+      "hash": "97579C6E0C7888E275B1B26FD4EA47EB1C792F85E7C08C9CFFC00154A08A8AE0",
+      "size": 6151680,
       "keepPlayerChanges": false
     },
     {
       "path": "BepInEx/plugins/SteadyFrame.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/SteadyFrame.dll",
-      "hash": "01255BF687217D57962A01470A3AC6F13C5CF4176E57000BDB7DAFDDF257384D",
-      "size": 1101824,
+      "hash": "5207FDA6A77D5A83A4B61986066451D3C90736C3543EF74E6A05073D123C91AF",
+      "size": 1164288,
       "keepPlayerChanges": false
     },
     {
@@ -854,6 +833,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/TrashItems.dll",
       "hash": "8431ABC7701E4E68713A2D2F30AEFD383F2C232616743BED239132E57F932F80",
       "size": 195584,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/UpgradeWorld.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/UpgradeWorld.dll",
+      "hash": "CE9327EF91321D3B87401C1170564D7D1B7040A76177F87F2BAD936ED4BB2529",
+      "size": 263168,
       "keepPlayerChanges": false
     },
     {
@@ -915,8 +901,8 @@
     {
       "path": "BepInEx/plugins/VanillaHardPatchServer_FIX.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardPatchServer_FIX.dll",
-      "hash": "611FF4CE0E67616D7D40226FD7C35D1459C26D3E14212B4AE36DA205A9E51506",
-      "size": 33792,
+      "hash": "99B6BE1F8BD624DA8C564655D27A0731C995136B6D8C7EFE8D2F23A4657E0EE8",
+      "size": 41472,
       "keepPlayerChanges": false
     },
     {
@@ -985,8 +971,8 @@
     {
       "path": "BepInEx/plugins/WeatherOverhaul.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/WeatherOverhaul.dll",
-      "hash": "A3C44B3C4CF9428B20A0F7769F61BCFA33E75C1F20239560E2663E7256FD46DC",
-      "size": 43800576,
+      "hash": "FF38629B27610AD01539AC594D12F6D07E3063BB81CC8509E1BD53258B11D02A",
+      "size": 64609280,
       "keepPlayerChanges": false
     },
     {
@@ -1494,13 +1480,6 @@
       "keepPlayerChanges": false
     },
     {
-      "path": "BepInEx/plugins/Skins_Player/NovaChitinArmor.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Skins_Player/NovaChitinArmor.dll",
-      "hash": "599A36B984C5EDC51DBB68356569B22CA6624B02249A3E36090C3425F47095F0",
-      "size": 4997632,
-      "keepPlayerChanges": false
-    },
-    {
       "path": "BepInEx/plugins/Translations/AdventureBackpacks.Russian.json",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Translations/AdventureBackpacks.Russian.json",
       "hash": "B5DB8BF5E51C043D967EFC9882F38F369F49CEE1B631DB12B2CD77C16578814F",
@@ -1692,8 +1671,8 @@
     {
       "path": "BepInEx/config/EpicLoot/patches/remove_disabled_gear.json",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/EpicLoot/patches/remove_disabled_gear.json",
-      "hash": "DE76C804512B779CCAD9C6C88F9BEF176890D7181185B9E752A9F444AFC748EA",
-      "size": 31412,
+      "hash": "675B99A20F9087732851F9DD5172BE1AB4D6245FDEDA51F6DD7FE6DFC6972BDF",
+      "size": 31126,
       "keepPlayerChanges": true
     },
     {

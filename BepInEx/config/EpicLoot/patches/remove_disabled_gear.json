@@ -15,7 +15,6 @@
       "Path": "$.ItemSets[*].Loot[?(@.Item == 'ss_lightwraithhelm' || @.Item == 'ss_lightwraith' || @.Item == 'ss_lightwraith_legs' || @.Item == 'ss_cape_lightwraith' || @.Item == 'bonetitanhelm' || @.Item == 'bonetitanchest' || @.Item == 'bonetitanlegs' || @.Item == 'bearhelm' || @.Item == 'bearchest' || @.Item == 'bearlegs' || @.Item == 'loxhunthelm' || @.Item == 'loxhuntchest' || @.Item == 'loxhuntlegs' || @.Item == 'ss_barbhelm' || @.Item == 'ss_barbchest' || @.Item == 'ss_barblegs' || @.Item == 'obswolfhelm' || @.Item == 'obswolfchest' || @.Item == 'obswolflegs')]",
       "Action": "Remove"
     },
-
     {
       "Path": "$.ItemSets[*].Loot[?(@.Item == 'heavycarhelm' || @.Item == 'heavycarchest' || @.Item == 'heavycarlegs' || @.Item == 'frostmagehelm' || @.Item == 'frostmagechest' || @.Item == 'frostmagelegs' || @.Item == 'druidhelm' || @.Item == 'druidchest' || @.Item == 'druidlegs' || @.Item == 'runeknighthelm' || @.Item == 'runeknightchest' || @.Item == 'runeknightlegs' || @.Item == 'bearhelm2' || @.Item == 'bearchest2' || @.Item == 'bearlegs2' || @.Item == 'samuraihelm' || @.Item == 'samuraichest' || @.Item == 'samurailegs' || @.Item == 'valkhelm' || @.Item == 'valkchest' || @.Item == 'valklegs')]",
       "Action": "Remove"
@@ -29,7 +28,7 @@
       "Action": "Remove"
     },
     {
-      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ss_cape_boar' || @.Item == 'ss_ashcape' || @.Item == 'ss_serpentcape' || @.Item == 'ss_storrcape' || @.Item == 'ss_cape_bear' || @.Item == 'ChitinHelmet' || @.Item == 'ChitinChest' || @.Item == 'ChitinLegs' || @.Item == 'ChitinCape')]",
+      "Path": "$.ItemSets[*].Loot[?(@.Item == 'ss_cape_boar' || @.Item == 'ss_ashcape' || @.Item == 'ss_serpentcape' || @.Item == 'ss_storrcape' || @.Item == 'ss_cape_bear')]",
       "Action": "Remove"
     },
     {
@@ -57,7 +56,7 @@
       "Action": "Remove"
     },
     {
-      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'ss_cape_boar' || @.Item == 'ss_ashcape' || @.Item == 'ss_serpentcape' || @.Item == 'ss_storrcape' || @.Item == 'ss_cape_bear' || @.Item == 'ChitinHelmet' || @.Item == 'ChitinChest' || @.Item == 'ChitinLegs' || @.Item == 'ChitinCape')]",
+      "Path": "$.LootTables[*].LeveledLoot[*].Loot[?(@.Item == 'ss_cape_boar' || @.Item == 'ss_ashcape' || @.Item == 'ss_serpentcape' || @.Item == 'ss_storrcape' || @.Item == 'ss_cape_bear')]",
       "Action": "Remove"
     },
     {
@@ -116,7 +115,6 @@
       "Path": "$.ItemSets[*].Loot[?(@.Item == 'ArmorMushroomcallerTome_DO' || @.Item == 'ArmorDeathcallerTome_DO' || @.Item == 'ArmorFrostcallerTome_DO' || @.Item == 'ArmorFirecallerTome_DO' || @.Item == 'ArmorStonecallerTome_DO' || @.Item == 'ArmorLightcallerTome_DO' || @.Item == 'ArmorStormcallerTome_DO' || @.Item == 'ArmorTotemcallerUtility_DO' || @.Item == 'ArmorWindcallerUtility_DO' || @.Item == 'ArmorBloodcallerTrinket_DO' || @.Item == 'ArmorInspirationTrinketBlackforest_DO' || @.Item == 'ArmorInspirationTrinketSwamp_DO' || @.Item == 'ArmorInspirationTrinketMountain_DO' || @.Item == 'ArmorInspirationTrinketPlains_DO' || @.Item == 'ArmorInspirationTrinketMistlands_DO' || @.Item == 'ArmorInspirationTrinketAshlands_DO' || @.Item == 'StaffMushroomcallerMushroom_DO' || @.Item == 'StaffTotemcallerTotem_DO' || @.Item == 'StaffTotemcallerBoomerang_DO' || @.Item == 'StaffDeathcallerBlaster_DO' || @.Item == 'StaffFrostcallerShotgun_DO' || @.Item == 'BowFrostcallerIce_DO' || @.Item == 'StaffFirecallerBlaster_DO' || @.Item == 'StaffFirecallerRing_DO' || @.Item == 'StaffStonecallerBurst_DO' || @.Item == 'StaffLightcallerHeal_DO' || @.Item == 'StaffLightcallerSphere_DO' || @.Item == 'StaffWindcallerBuff_DO' || @.Item == 'StaffStormcallerShocker_DO' || @.Item == 'StaffStormcallerSphere_DO' || @.Item == 'StaffBloodcallerHeal_DO' || @.Item == 'StaffBloodcallerShotgun_DO')]",
       "Action": "Remove"
     },
-
     {
       "Path": "$.RestrictedItems",
       "Action": "AppendAll",
@@ -141,7 +139,6 @@
         "trueskoglegs", "sven2", "sven3", "sven2chest", "sven2legs", "ss_frodehelm", "ss_frodechest",
         "ss_frodelegs", "ss_storrhelm", "ss_storrchest", "ss_storrlegs", "wshelm", "wschest", "wslegs",
         "ss_cape_boar", "ss_ashcape", "ss_serpentcape", "ss_storrcape", "ss_cape_bear",
-        "ChitinHelmet", "ChitinChest", "ChitinLegs", "ChitinCape",
         "ArmorLegionaryHelmet_DO", "ArmorLegionaryChest_DO", "ArmorLegionaryLegs_DO",
         "ArmorSilentThornHelmet_DO", "ArmorSilentThornChest_DO", "ArmorSilentThornLegs_DO",
         "ArmorCrusaderHelmet_DO", "ArmorCrusaderChest_DO", "ArmorCrusaderLegs_DO", "ArmorCrusaderCape_DO",
