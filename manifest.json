@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 17:52:24",
-  "totalFiles": 544,
+  "updatedAt": "2026-12-27 18:51:32",
+  "totalFiles": 546,
   "files": [
     {
       "path": ".doorstop_version",
@@ -280,6 +280,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/MidnightsFX.AchievementEnabler.cfg",
       "hash": "A39C8E3239C39F36AEF08F9ACF4F198AE74EC7A128FC0F5AA17DCA64B2F1F32C",
       "size": 4916,
+      "keepPlayerChanges": true
+    },
+    {
+      "path": "BepInEx/config/MidnightsFX.NetworkPerformanceSystem.cfg",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/MidnightsFX.NetworkPerformanceSystem.cfg",
+      "hash": "BC90A36BA2E65A7E0441620EC029C4357564CC9F8DD8EDA4C3214D6B988F8507",
+      "size": 41916,
       "keepPlayerChanges": true
     },
     {
@@ -763,6 +770,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Mod_Hard_Ward.dll",
       "hash": "9AC0716F1217C8FE31F8CE8FDEE9D992EE4D4EF5B1A627C5A407E4EC1B1931A6",
       "size": 64000,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/NetworkPerformanceSystem.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/NetworkPerformanceSystem.dll",
+      "hash": "75C075D5462BD5BFD5EF2B99383D72415AA9E53C5BE7128E7EDEACE3E2B0E302",
+      "size": 562688,
       "keepPlayerChanges": false
     },
     {
