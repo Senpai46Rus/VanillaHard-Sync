@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26 22:01:02",
-  "totalFiles": 545,
+  "updatedAt": "2026-12-27 05:37:46",
+  "totalFiles": 544,
   "files": [
     {
       "path": ".doorstop_version",
@@ -280,13 +280,6 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/MidnightsFX.AchievementEnabler.cfg",
       "hash": "A39C8E3239C39F36AEF08F9ACF4F198AE74EC7A128FC0F5AA17DCA64B2F1F32C",
       "size": 4916,
-      "keepPlayerChanges": true
-    },
-    {
-      "path": "BepInEx/config/MidnightsFX.NetworkPerformanceSystem.cfg",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/config/MidnightsFX.NetworkPerformanceSystem.cfg",
-      "hash": "BC90A36BA2E65A7E0441620EC029C4357564CC9F8DD8EDA4C3214D6B988F8507",
-      "size": 41916,
       "keepPlayerChanges": true
     },
     {
@@ -773,13 +766,6 @@
       "keepPlayerChanges": false
     },
     {
-      "path": "BepInEx/plugins/NetworkPerformanceSystem.dll",
-      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/NetworkPerformanceSystem.dll",
-      "hash": "75C075D5462BD5BFD5EF2B99383D72415AA9E53C5BE7128E7EDEACE3E2B0E302",
-      "size": 562688,
-      "keepPlayerChanges": false
-    },
-    {
       "path": "BepInEx/plugins/NoBigTree.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/NoBigTree.dll",
       "hash": "0F3096FF8C41BB98025BB2A7DE5FCDEE9C31C10BC95E89C880A515C549B43775",
@@ -882,6 +868,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardGuard_Strazh.dll",
       "hash": "965420031ECE2F89B19E90F078AEF678A6323701CE432D5D814E9AC2A6F03C3D",
       "size": 33280,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/VanillaHardNetFix.dll",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardNetFix.dll",
+      "hash": "099F0A6B14A3C7BD4483989A8144E7C6189E01F9C20448393611DF8469EE1128",
+      "size": 16896,
       "keepPlayerChanges": false
     },
     {
