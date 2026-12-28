@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 19:54:06",
+  "updatedAt": "2026-12-28 20:29:24",
   "totalFiles": 545,
   "files": [
     {
@@ -768,8 +768,8 @@
     {
       "path": "BepInEx/plugins/Mod_Hard_Ward.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/Mod_Hard_Ward.dll",
-      "hash": "D1253F03D9BFE79E5D75D532373F343E24498E357584397E702C117B40C29F38",
-      "size": 65536,
+      "hash": "B8AD5F257462C8CB82E7FA0E55281D389796F8E6E1EC6FE9F04F2FF1DEDC6C8B",
+      "size": 66048,
       "keepPlayerChanges": false
     },
     {
