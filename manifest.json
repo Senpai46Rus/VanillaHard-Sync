@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 19:05:30",
+  "updatedAt": "2026-12-28 04:19:29",
   "totalFiles": 545,
   "files": [
     {
@@ -887,8 +887,8 @@
     {
       "path": "BepInEx/plugins/VanillaHardPatchServer.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VanillaHardPatchServer.dll",
-      "hash": "4C0276A623A3821C9D29A956B960A376A512CB33262FACE7EA47BEF0D2219FF4",
-      "size": 77312,
+      "hash": "64DDE1A894DC6ED22249D7965FC3B0AF43DF9065E0F15DF9B13552F4AE5E73D6",
+      "size": 84480,
       "keepPlayerChanges": false
     },
     {
