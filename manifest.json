@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 10:19:28",
+  "updatedAt": "2026-12-28 12:20:17",
   "totalFiles": 545,
   "files": [
     {
@@ -957,8 +957,8 @@
     {
       "path": "BepInEx/plugins/VH_Terrain.dll",
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/VH_Terrain.dll",
-      "hash": "DBAC7BBD0958B38768BCA93E02DF8184DA158400F478F1125775E50CB1BD280D",
-      "size": 28160,
+      "hash": "6652705F6AA145031E58DABC72195411E94070C006CE619F8B95A62429EDC0AD",
+      "size": 29696,
       "keepPlayerChanges": false
     },
     {
