@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 02:55:56",
-  "totalFiles": 292,
+  "updatedAt": "2026-12-31 19:47:57",
+  "totalFiles": 293,
   "files": [
     {
       "path": ".doorstop_version",
@@ -1330,6 +1330,13 @@
       "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/CustomLoadingScreens/36.png",
       "hash": "73755FC6127C13DDC1F282552BE386A36D9A9279502064D358E62C155D1B23D1",
       "size": 3068228,
+      "keepPlayerChanges": false
+    },
+    {
+      "path": "BepInEx/plugins/CustomLoadingScreens/37.png",
+      "url": "https://raw.githubusercontent.com/Senpai46Rus/VanillaHard-Sync/main/BepInEx/plugins/CustomLoadingScreens/37.png",
+      "hash": "C3E5EFBFDFA8E9709BF45AFDB51CD2F4EAF9E47F08CF2894C523717A79F1B391",
+      "size": 3972533,
       "keepPlayerChanges": false
     },
     {
